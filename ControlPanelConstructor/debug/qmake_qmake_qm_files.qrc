@@ -1,0 +1,6 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/translation/">
+<file alias="ru.qm">C:/Projects/ControlPanelConstructor/debug/ru.qm</file>
+<file alias="en.qm">C:/Projects/ControlPanelConstructor/debug/en.qm</file>
+</qresource>
+</RCC>

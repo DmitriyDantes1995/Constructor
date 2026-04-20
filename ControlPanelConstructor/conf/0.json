@@ -1,0 +1,120 @@
+{
+    "Pribor_1": [
+        {
+            "fullPath": "Pribor_001_podlogka.svg",
+            "height": 220,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "Pribor_1",
+            "type": "Pribor_1",
+            "width": 212,
+            "x": 9.199999999999989,
+            "y": 345.97499999999997,
+            "z": 100
+        },
+        {
+            "fullPath": "Pribor_001_podlogka.svg",
+            "height": 220,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "Pribor_1",
+            "type": "Pribor_1",
+            "width": 212,
+            "x": 6.2000000000000455,
+            "y": 576.9750000000001,
+            "z": 100
+        }
+    ],
+    "Unknown": [
+        {
+            "fullPath": "Podlogka_pribor_002.svg",
+            "height": 220,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "",
+            "type": "Unknown",
+            "width": 212,
+            "x": 511.20000000000005,
+            "y": 662.9750000000001,
+            "z": 0
+        },
+        {
+            "fullPath": "Zapri_fonar_off.svg",
+            "height": 93,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "",
+            "type": "Unknown",
+            "width": 202,
+            "x": 336.20000000000005,
+            "y": 655.4749999999999,
+            "z": 0
+        },
+        {
+            "fullPath": "Zapri_fonar_off.svg",
+            "height": 93,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "",
+            "type": "Unknown",
+            "width": 202,
+            "x": 365.20000000000005,
+            "y": 457.47499999999997,
+            "z": 0
+        },
+        {
+            "fullPath": "Zapri_fonar_off.svg",
+            "height": 93,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "",
+            "type": "Unknown",
+            "width": 202,
+            "x": 415.20000000000005,
+            "y": 332.47499999999997,
+            "z": 0
+        },
+        {
+            "fullPath": "Zapysk_lev_off.svg",
+            "height": 93,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "",
+            "type": "Unknown",
+            "width": 202,
+            "x": 438.20000000000005,
+            "y": 547.4749999999999,
+            "z": 0
+        }
+    ],
+    "central_panel": [
+        {
+            "fullPath": "Podlogka_cnt_panel.svg",
+            "height": 1078,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "central_panel",
+            "type": "central_panel",
+            "width": 1355,
+            "x": -8.299999999999955,
+            "y": -9.024999999999977,
+            "z": 100
+        }
+    ]
+}

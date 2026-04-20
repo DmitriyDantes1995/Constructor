@@ -1,0 +1,34 @@
+{
+    "Pribor_1": [
+        {
+            "fullPath": "C:/Projects/ControlPanelConstructor/components/Su_25/cab_1/right_bort/arrows/Pribor_1/Pribor_1.qml",
+            "height": 220,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "Pribor_1",
+            "type": "Pribor_1",
+            "width": 212,
+            "x": 213.20000000000005,
+            "y": 391.975,
+            "z": 100
+        }
+    ],
+    "central_panel": [
+        {
+            "fullPath": "C:/Projects/ControlPanelConstructor/components/Su_25/cab_1/Central_bort/central_panel.qml",
+            "height": 1078,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "central_panel",
+            "type": "central_panel",
+            "width": 1355,
+            "x": 8.700000000000045,
+            "y": -35.02499999999998,
+            "z": 99
+        }
+    ]
+}

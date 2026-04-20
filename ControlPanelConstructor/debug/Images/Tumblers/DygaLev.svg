@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 18 87">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#_Безымянный_градиент_72);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: url(#_Безымянный_градиент_71);
+      }
+
+      .cls-3 {
+        fill: #b8cfce;
+      }
+
+      .cls-4 {
+        fill: url(#_Безымянный_градиент_72-2);
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент_71" data-name="Безымянный градиент 71" x1="8185.9" y1="2914.6" x2="9824.3" y2="2914.6" gradientTransform="translate(-77.8 -112.5) scale(0 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8cfce"/>
+      <stop offset=".2" stop-color="#b8cfce"/>
+      <stop offset=".5" stop-color="#42605c"/>
+      <stop offset="1" stop-color="#42605c"/>
+    </linearGradient>
+    <linearGradient id="_Безымянный_градиент_72" data-name="Безымянный градиент 72" x1=".6" y1="7.3" x2="42.6" y2="7.3" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8cfce"/>
+      <stop offset=".4" stop-color="#b8cfce"/>
+      <stop offset=".5" stop-color="#42605c"/>
+      <stop offset="1" stop-color="#42605c"/>
+    </linearGradient>
+    <linearGradient id="_Безымянный_градиент_72-2" data-name="Безымянный градиент 72" x1=".4" y1="80.6" x2="38.8" y2="80.6" xlink:href="#_Безымянный_градиент_72"/>
+  </defs>
+  <!-- Generator: Adobe Illustrator 28.7.1, SVG Export Plug-In . SVG Version: 1.2.0 Build 142)  -->
+  <g>
+    <g id="_Слой_1" data-name="Слой_1">
+      <path class="cls-2" d="M1,.4c2,.9,3.7,5.2,5.1,12.8l.2,1.2h0c1.5,8.5,2.2,18.4,2.2,30s-.8,22.1-2.3,30.6v.6c-1.5,7.6-3.2,11.8-5.2,12.8v-.2l-.7.4v-13.6h.7v4.4l.4-.7,1.2-3.7,1-5.1c1-6.9,1.5-15.2,1.5-24.9s-.5-18.1-1.5-25l-1.1-5.5h0c0-.1-1.1-3.2-1.1-3.2l-.4-.8v3.8H.3V.2h.2l.5.2"/>
+      <path class="cls-1" d="M11.3,14.4h-1.2c0,0-3.4,0-3.4,0l-.2-1.1C5.2,5.7,3.5,1.5,1.5.5h-.4c0,0-.5-.2-.5-.2h11.2c1.7.1,3.2.8,4.4,2.1,1.4,1.4,2.1,3,2.1,5,0,2-.7,3.7-2.1,5.1-1.4,1.3-3,2-4.9,2"/>
+      <path class="cls-3" d="M.9-.3h.4c2,1.1,3.7,5.3,5.1,12.9l.2,1.1h4.4c0,0,.2,0,.2,0h-1.3c0,.1-1,0-1,0h-2.2c1.5,8.4,2.2,18.4,2.2,30s-.8,21.9-2.3,30.4v.8c-1.6,7.5-3.3,11.8-5.2,12.7v-.2l-.4.3h5.8c0,0,2.8,0,2.8,0h.8c0,0,.2,0,.2,0h0c0,0-.5,0-.5,0h-.8s-.9,0-.9,0H.5s0,0,0,0H.2c0,0,.7-.5.7-.5v.2c2-.9,3.7-5.2,5.1-12.8v-.6c1.7-8.5,2.5-18.7,2.5-30.6s-.7-21.5-2.2-29.9h0c0-.1-.2-1.3-.2-1.3C4.5,4.8,2.8.6.9-.3"/>
+      <path class="cls-4" d="M9.9,87.4h-1c0,0-2.8,0-2.8,0H.4c0,0,.4-.2.4-.2v.2c2-.9,3.7-5.2,5.1-12.7v-.8h5.2c1.3.3,2.5.9,3.5,1.9,1.3,1.3,2,2.9,2,4.9,0,1.9-.7,3.5-2,4.8-1,1-2.2,1.6-3.5,1.9h0c0,0-.5,0-.5,0h-.7"/>
+    </g>
+  </g>
+</svg>

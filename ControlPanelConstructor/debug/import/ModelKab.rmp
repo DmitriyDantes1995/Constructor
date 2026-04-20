@@ -1,0 +1,1026 @@
+Run parameters=debug
+Model index=8
+//ValueType;ParamID;Name;ByteOffset;BitOffset;BitStrLength;HiBit;HiBitWeight;Dimension;ValueFormat;Freq;PlayValue
+DWORD;FrameCount;Счетчик кадров;46;0;0;0;0;;#0;8;NAN
+Unsigned short integer;WriteCount;Кол. байт на запись;50;0;0;0;0;;#0;8;1365
+Bit field;tbl_purdeltah;Переключатель dН : dН10–0,...,dН0–5,...,dН-10–10;62;0;4;0;0;;#0;8;NAN
+Bit field;btn_purczone;Кнопки Центр зоны : 1-ЦЗлев, 2-ЦЗвперед, 4-ЦЗправ;62;4;3;0;0;;#0;8;NAN
+Bit field;tbl_purnaved;Переключатель Наведение : 1- автомат, 0 - ручной;62;7;1;0;0;;#0;8;NAN
+Bit field;tbl_purapapk;Переключатель АПК/ОТКЛ/АП : ОТКЛ – 0, АПК – 1, АП – 2;63;0;2;0;0;;#0;8;NAN
+Bit field;tbl_purradiate;Переключатель ИЗЛ/ОТКЛ/ЭКВ : ОТКЛ – 0, ИЗЛ – 1, ЭКВ – 2;63;2;2;0;0;;#0;8;NAN
+Bit field;tbl_pursnp;Переключатель СНП : 0 - ЗРК(АВТ), 1 - ППС, 2 - ЗПС;63;4;2;0;0;;#0;8;NAN
+Bit field;tbl_purmode;Переключатель РЕЖИМЫ РЛС : Fi0-0,НАВИГ-1,ОЛС-2,РЛС-3,ВЕРТ-4,ОПТ-5,ШЛЕМ-6;63;6;3;0;0;;#0;8;NAN
+Bit field;tbl_purlockon;Переключатель Захват : 1 - автомат, 0 - ручной;64;1;1;0;0;;#0;8;NAN
+Bit field;tbl_purld;Переключатель ЛД;64;2;1;0;0;;#0;8;NAN
+Bit field;tbl_purind;Переключатель Индикация : АЗ-V - 0, АЗ-Д - 1, ОБН - 2;64;3;2;0;0;;#0;8;NAN
+Bit field;btn_saulanding;Кнопка – лампа Посадка;65;0;1;0;0;;#0;8;NAN
+Bit field;btn_sauaiming;Кнопка – лампа Наведение;65;1;1;0;0;;#0;8;NAN
+Bit field;btn_saunav;Кнопка – лампа Навигация;65;2;1;0;0;;#0;8;NAN
+Bit field;btn_sauhrv;Кнопка – лампа Нрв;65;3;1;0;0;;#0;8;NAN
+Bit field;btn_sauvert;Кнопка – лампа Вертикаль;65;4;1;0;0;;#0;8;NAN
+Bit field;btn_saustabh;Кнопка – лампа Стабилизация высоты (Н-БАР);65;5;1;0;0;;#0;8;NAN
+Bit field;btn_sauautopilot;Кнопка – лампа АП (АВТОМ);65;6;1;0;0;;#0;8;NAN
+Bit field;btn_saureset;Кнопка Сброс;65;7;1;0;0;;#0;8;NAN
+Bit field;tbl_ilsindic;Переключатель ИНДИКАЦИЯ : ВЗЛЕТ-0, Н11-1, Н5-2, Н0.2-3, Нмал-4, ПОСАДКА-5;66;0;3;0;0;;#0;8;NAN
+Bit field;tbl_saulink;Переключатель Связь САУ-СДУ;66;3;1;0;0;;#0;8;NAN
+Bit field;tbl_sduhardlink;Переключатель Жесткая связь;67;0;1;0;0;;#0;8;NAN
+Bit field;tbl_sdukshman;Переключатель КШ ручной;67;1;1;0;0;;#0;8;NAN
+Bit field;tbl_sduchannel;Кнопки сброс отказа канала СДУ : 1ch-1, 2ch-2, 3ch-4 ,4ch-8;67;2;4;0;0;;#0;8;NAN
+Bit field;tbl_sdudampgam;Переключатель ДЕМПФЕР КРЕН;67;6;1;0;0;;#0;8;NAN
+Bit field;tbl_sdudampyaw;Переключатель ДЕМПФЕР КУРС;67;7;1;0;0;;#0;8;NAN
+Bit field;tbl_sdumode;Переключатель АВТ-0, ПОЛЕТ-1, ПОСАДКА-2;68;0;2;0;0;;#0;8;NAN
+Unsigned short integer;rst_sdukshenter;Потенциометр ВВОД КШ [0 - 65535]: 0-0.5 шкалы, 65535-3.0 шкалы;69;0;0;0;0;;#0;8;NAN
+Bit field;tbl_condoff;Переключатель Отключ. Кондиц.;71;0;1;0;0;;#0;8;NAN
+Bit field;tbl_cockpitheating;Переключатель Обогрев кабины: 0-Откл., 1-Автомат., 2-Горяч., 3-Холод.;71;1;2;0;0;;#0;8;NAN
+Bit field;tbl_netintakeopen;Переключатель СЕТКИ ВОЗД. ЗАБ.: 0 - ОТКР, 1 - АВТ;71;3;1;0;0;;#0;8;NAN
+Bit field;tbl_limalphany;Переключатель ОГРАНИЧИТ. a, ny;71;4;1;0;0;;#0;8;NAN
+Bit field;tbl_gear_dir;Переключатель Управл. нос. колесом;71;5;1;0;0;;#0;8;NAN
+Bit field;tbl_light;Переключатель Фары : рулеж - 0, посадка – 1, откл - 2;71;6;2;0;0;;#0;8;NAN
+Bit field;tbl_flaps;Переключатель Закрылки : 1 - выпущены, 0 - убраны;72;0;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_fuelstop_lh;Переключатель Перекр. кран лев.: 1 - закрыт., 0 - открыт.;72;1;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_fuelstop_rh;Переключатель Перекр. кран прав. : 1 - закрыт., 0 - открыт.;72;2;1;0;0;;#0;8;NAN
+Bit field;btn_fireext_lh;Кнопка Огнетуш.Лев.;72;3;1;0;0;;#0;8;NAN
+Bit field;btn_fireext_rh;Кнопка Огнетуш.Прав.;72;4;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_airstart_lh;Переключатель Дубл. запуск в водухе лев. дв.;72;5;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_airstart_rh;Переключатель Дубл. запуск в водухе прав. дв.;72;6;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_sppoff_lh;Переключатель Откл. СПП лев. дв.;72;7;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_sppoff_rh;Переключатель Откл. СПП прав. дв.;73;0;1;0;0;;#0;8;NAN
+Bit field;tbl_emergaboff_lh;Переключатель АВАР. ОТКЛ. ФОРСАЖА ЛЕВ. ДВИГАТЕЛЯ;73;1;1;0;0;;#0;8;NAN
+Bit field;tbl_emergaboff_rh;Переключатель АВАР. ОТКЛ. ФОРСАЖА ПРАВ. ДВИГАТЕЛЯ;73;2;1;0;0;;#0;8;NAN
+Bit field;tbl_reserveintake_lh;Переключатель ЛЕВ. ВОЗД. ЗАБ. : РЕЗЕРВ-1, АВТ-2, РУЧ-0;73;3;2;0;0;;#0;8;NAN
+Bit field;tbl_reserveintake_rh;Переключатель ПРАВ. ВОЗД. ЗАБ. : РЕЗЕРВ-1, АВТ-2, РУЧ-0;73;5;2;0;0;;#0;8;NAN
+Bit field;tbl_leading_edge;Переключатель НОСКИ КРЫЛА : АВТ-2, ВЫПУЩЕНЫ-1, УБРАНЫ-0;73;7;2;0;0;;#0;8;NAN
+Bit field;tbl_flapper_rudder;Переключатель ФЛАПЕР. АВТ.;74;1;1;0;0;;#0;8;NAN
+Bit field;tbl_rs2_nb_off;РК ПШ РС-2(КВ) откл;74;2;1;0;0;;#0;8;NAN
+Bit field;tbl_spu_res_spu;Переключатель РЕЗЕРВ. СПУ;75;0;1;0;0;;#0;8;NAN
+Bit field;tbl_spu_res_rs;Переключатель РЕЗЕРВ. РС;75;1;1;0;0;;#0;8;NAN
+Bit field;tbl_spu_emerg_rx;Переключатель АВАР. ПРМ;75;2;1;0;0;;#0;8;NAN
+Bit field;tbl_spu_ark_rsbn;Переключатель АРК. РСБН;75;3;1;0;0;;#0;8;NAN
+Bit field;tbl_rs2_tx;Переключатель ПРД : УКВ-0, КВ-1;75;4;1;0;0;;#0;8;NAN
+Bit field;tbl_rs2_ch;Переключатель Каналы РС-2 (КВ)  : '1'-1 канал,...,'20'-20 канал;75;5;5;0;0;;#0;8;NAN
+Bit field;tbl_rs1_ch;Переключатель Каналы РС-1 (УКВ) : '1'-1 канал,...,'20'-20 канал;76;2;5;0;0;;#0;8;NAN
+Bit field;tbl_rs1_nb;Переключатель ПШ РС1;76;7;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_rs2_volume;Потенциометр Громкость РС-КВ;77;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_rs2_nb;Потенциометр ПШ РС-2;79;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_rs1_volume;Потенциометр Громкость РС-УКВ;81;0;0;0;0;;#0;8;NAN
+Bit field;tbl_aimwave;Переключатель Волна;83;0;6;6;0;;;8;8
+Bit field;tbl_aimcode;Переключатель Шифр : 1-20;83;6;5;0;0;;#0;8;NAN
+Bit field;tbl_aimcarry;Переключатель Разнос : 1-8;84;3;4;0;0;;#0;8;NAN
+Bit field;btn_aim_change_end;Кнопка ПЕРЕХ. ОКОНЧ.;84;7;1;0;0;;#0;8;NAN
+Bit field;btn_aim_spk;Кнопка РЕЖИМ СПК;85;0;1;0;0;;#0;8;NAN
+Bit field;btn_aim_alm;Кнопка РЕЖИМ АЛМ;85;1;1;0;0;;#0;8;NAN
+Bit field;tbl_rls_sgo_lock_off;Переключатель БЛОКИР. СГО ОТКЛ.;86;0;1;0;0;;#0;8;NAN
+Bit field;tbl_rls_litera_rls;Переключатель Литера РЛС;86;1;4;0;0;;#0;8;NAN
+Bit field;tbl_rls_litera_27and33;Переключатель Литера 27 и 33;86;5;4;0;0;;#0;8;NAN
+Bit field;tbl_rls_progr;Переключатель ПРОГРАММА;87;1;4;0;0;;#0;8;NAN
+Bit field;tbl_rls_mode;Переключатель : ОТКЛ-0, КАБР.-1, ГРУППА.-2, ОДИН-3;87;5;3;0;0;;#0;8;NAN
+Bit field;tbl_plane_force1_1;Переключатель Сам.сил.1- 1;88;0;1;0;0;;#0;8;NAN
+Bit field;tbl_plane_force1_2;Переключатель Сам.сил.1- 2;88;1;1;0;0;;#0;8;NAN
+Bit field;tbl_plane_force2_1;Переключатель Сам.сил.2- 1;88;2;1;0;0;;#0;8;NAN
+Bit field;tbl_plane_force2_2;Переключатель Сам.сил.2- 2;88;3;1;0;0;;#0;8;NAN
+Bit field;tbl_radio_el1_1;Переключатель Радиоэл.1-1;88;4;1;0;0;;#0;8;NAN
+Bit field;tbl_radio_el1_2;Переключатель Радиоэл.1-2;88;5;1;0;0;;#0;8;NAN
+Bit field;tbl_radio_el2_1;Переключатель Радиоэл.2-1;88;6;1;0;0;;#0;8;NAN
+Bit field;tbl_radio_el2_2;Переключатель Радиоэл.2-2;88;7;1;0;0;;#0;8;NAN
+Bit field;tbl_spec_sys1_1;Переключатель Спецсист.1-1;89;0;1;0;0;;#0;8;NAN
+Bit field;tbl_spec_sys1_2;Переключатель Спецсист.1-2;89;1;1;0;0;;#0;8;NAN
+Bit field;tbl_spec_sys2_1;Переключатель Спецсист.2-1;89;2;1;0;0;;#0;8;NAN
+Bit field;tbl_spec_sys2_2;Переключатель Спецсист.2-2;89;3;1;0;0;;#0;8;NAN
+Bit field;btn_str_density;Кнопка ПЛОТНОСТЬ;90;0;1;0;0;;#0;8;NAN
+Bit field;btn_str_charge;Кнопка РАСХОД;90;1;1;0;0;;#0;8;NAN
+Bit field;btn_str_max;Кнопка МАКС;90;2;1;0;0;;#0;8;NAN
+Bit field;btn_str_null;Кнопка НУЛЬ;90;3;1;0;0;;#0;8;NAN
+Bit field;btn_str_pump;Кнопка НАСОСЫ;90;4;1;0;0;;#0;8;NAN
+Bit field;tbl_krutilka3;Переключатель: TCI-0, PT-1, TC-2;90;5;2;0;0;;#0;8;NAN
+Bit field;tbl_krutilka4;Переключатель: АВТ-0, РУЧ-1, ОТКЛ-2, I-3, II-4, -5;90;7;3;0;0;;#0;8;NAN
+Bit field;tbl_adpress;Переключатель положения головки АД-15 : 0-min, 1-промежут, 2-max;91;2;2;0;0;;#0;8;NAN
+Bit field;tbl_canopy;Переключатель Фонарь : открыт  - 2, приоткрыт – 1, закрыт - 0;92;0;2;2;0;;;8;8
+Bit field;btn_chuterelease;Кнопка Выпуск парашюта;92;2;1;0;0;;#0;8;NAN
+Bit field;btn_chutejet;Кнопка Сброс парашюта;92;3;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_ub;Переключатель РЕЖИМ ДВИГАТЕЛЯ УЧЕБНО-БОЕВОЙ;92;4;1;0;0;;#0;8;NAN
+Bit field;btn_radio_upr;Кнопка РАДИО УПР;92;5;1;0;0;;#0;8;NAN
+Bit field;tbl_ctrl_pres;Переключатель КОНТР ДАВЛ;92;7;1;0;0;;#0;8;NAN
+Bit field;tbl_oxy100;Переключатель 100% О2;93;0;1;0;0;;#0;8;NAN
+Bit field;tbl_oxyemergon;Переключатель Авар. вкл.;93;1;1;0;0;;#0;8;NAN
+Bit field;tbl_oxyopen;Переключатель Кислород летчика: 0-закрыто ,1-открыто;93;2;1;0;0;;#0;8;NAN
+Bit field;tbl_cocpitfood;Переключатель ВЕНТИЛЯЦИЯ КАБИНЫ : 0 - откр, 1 - закрыто, 2-обдув козырька;93;3;2;0;0;;#0;8;NAN
+Unsigned short integer;rst_emergbrake;Потенциометр рукоятки АВАР. ТОРМ;94;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_vol_spu;Потенциометр Громкость СПУ;96;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_tempkab;Потенциометр Задатчик температуры;98;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_suitvent;ВЕНТИЛ.ОДЕЖДЫ : 0 - закрыто, 1 - открыто;100;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_emergdepress;Потенциометр Авар. разгем.: загерм – 0, разгерм – 1;102;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_ctrl_press;Потенциометр КОНТР ДАВЛ;104;0;0;0;0;;#0;8;NAN
+Bit field;btn_stores;Кнопка ВЫБОР ПОДВЕСОК;106;0;1;0;0;;#0;8;NAN
+Bit field;btn_rudmrk;Кнопка ВВОД;106;1;1;0;0;;#0;8;NAN
+Bit field;btn_rudradio;Кнопка Рация;106;2;1;0;0;;#0;8;NAN
+Bit field;btn_rudairbrake;Кнопка Тормозные щитки : 1 - выпуск, 0 - уборка;106;3;1;0;0;;#0;8;NAN
+Bit field;btn_rudreset;Кнопка СБРОС;106;4;1;0;0;;#0;8;NAN
+Bit field;btn_spu;Кнопка СПУ;106;5;1;0;0;;#0;8;NAN
+Bit field;btn_rudvp;Кнопка СБРОС ДО-ЛТЦ;106;6;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_rudlh;Потенциометр РУД левый;107;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_rudrh;Потенциометр РУД правый;109;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_rudd;Потенциометр Руд;111;0;0;0;0;;#0;8;NAN
+Bit field;btn_pu_emptypodjet;Кнопка Сброс пустых блоков;113;0;1;0;0;;#0;8;NAN
+Bit field;tbl_psrkompl;Переключатель Серия:  0-Один, 1-Часть, 2-0.1, 3-0.2, 4-0.4;113;1;3;0;0;;#0;8;NAN
+Bit field;tbl_pu_reservlaunch;Переключатель Неупр пуск;113;4;1;0;0;;#0;8;NAN
+Bit field;tbl_pu_cut;Переключатель Отсечка;113;5;1;0;0;;#0;8;NAN
+Bit field;tbl_psrmaster;Переключатель Глав вкл;113;6;1;0;0;;#0;8;NAN
+Bit field;tbl_psr_pr_auto;Переключатель ПР : 0-Руч, 1- Авт;113;7;1;0;0;;#0;8;NAN
+Bit field;tbl_puair;Переключатель Воздух-Земля : 1 - Воздух, 0 - Земля.;114;0;1;0;0;;#0;8;NAN
+Bit field;tbl_pubrake;Переключатель ТОРМОЗ-БЕЗ ТОРМ. : 1 – тормоз, 0 – без тормоза;114;1;1;0;0;;#0;8;NAN
+Bit field;tbl_puexpl;Переключатель Взрыв-Невзрыв : 1 - Взрыв, 0 - Невзрыв.;114;2;1;0;0;;#0;8;NAN
+Bit field;btn_puemergjet;Переключатель Аварийный сброс;114;3;1;0;0;;#0;8;NAN
+Bit field;btn_hudtest;Кнопка Тест ИЛС;115;0;1;0;0;;#0;8;NAN
+Bit field;tbl_hudmode;Переключатель: 0 – Ночь, 1 – День, 2 – Сетка;115;1;2;0;0;;#0;8;NAN
+Bit field;btn_hudfilter;Рычаг управления светоограничительной шторкой 1 - шторка в поле зрения, 0 - шторка вне поля зрения;115;3;1;0;0;;#0;8;NAN
+Bit field;btn_cso;Кнопка - лампа Смотри табло;115;4;1;0;0;;#0;8;NAN
+Bit field;tbl_ipvlabel;Переключатель МЕТКА-ТРАССА : 0 - метка, 1 - трасса;115;5;1;0;0;;#0;8;NAN
+Bit field;tbl_ipvtkt;Переключатель ТАКТ-ДУБЛ : 0 - дублирование, 1 - тактика;115;6;1;0;0;;#0;8;NAN
+Bit field;tbl_trimble_pwr_on;Тумблер питания пульта Trimble 1000DC;115;7;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_hudbright;Потенциометр Яркость ИЛС;116;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_ipvbright;Потенциометр Яркость ИПВ;118;0;0;0;0;;#0;8;NAN
+Bit field;trimble_dev_state;Статус пульта;120;0;8;0;0;;#0;8;NAN
+Bit field;btn_trimble_nav;Кнопка Nav;121;0;1;0;0;;#0;8;NAN
+Bit field;btn_trimble_wpt;Кнопка Wpt;121;1;1;0;0;;#0;8;NAN
+Bit field;btn_trimble_fpl;Кнопка Fpl;121;2;1;0;0;;#0;8;NAN
+Bit field;btn_trimble_calc;Кнопка Calc;121;3;1;0;0;;#0;8;NAN
+Bit field;btn_trimble_aux;Кнопка Aux;121;4;1;0;0;;#0;8;NAN
+Bit field;btn_trimble_dto;Кнопка D->;121;5;1;0;0;;#0;8;NAN
+Bit field;btn_trimble_msg;Кнопка Msg;121;6;1;0;0;;#0;8;NAN
+Bit field;btn_trimble_ent;Кнопка Ent;121;7;1;0;0;;#0;8;NAN
+Bit field;btn_trimble_apt_vor;Кнопка Apt/Vor;122;0;1;0;0;;#0;8;NAN
+Bit field;rst_trimble_rst1;Потенциометр внешняя ручка [0 - 255];123;0;8;0;0;;#0;8;NAN
+Bit field;rst_trimble_rst2;Потенциометр внутренняя ручка [0 - 255];124;0;8;0;0;;#0;8;NAN
+Bit field;trimble_lumin;Код от фотодиода [0 - 255];125;0;8;0;0;;#0;8;NAN
+Bit field;btn_kpparr;Кнопка Арретир;126;0;1;0;0;;#0;8;NAN
+Bit field;btn_pnptest;Кнопка Тест ПНП;126;1;1;0;0;;#0;8;NAN
+Bit field;btn_hydro_akk_test;Кнопка КОНТР ГИДРОАК;126;2;1;0;0;;#0;8;NAN
+Bit field;btn_vk;Кнопка ВИЗУАЛ КОРРЕКЦ;126;3;1;0;0;;#0;8;NAN
+Bit field;tbl_trimrp;Переключатель Триммер РH : влево - 1, нейтраль - 0, вправо - 2;126;4;2;0;0;;#0;8;NAN
+Short integer;rst_kpptet;Потенциометр кремальеры устатановки нуля шкалы тангажа : (диапазон -90.0 - +90.0 град), -900-min, 900-max;127;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_da_200;Потенциометр ДА-200;129;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_pnpzk;Потенциометр заданного курса  : (диапазон 0 - 360 град), 0-min, 3600-max;131;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_pnpzpu;Потенциометр заданного путевого угла  : (диапазон 0 - 360 град), 0-min, 3600-max;133;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_klin_lh;Потенциометр КЛИН ВЗ лев;135;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_klin_rh;Потенциометр КЛИН ВЗ прав;137;0;0;0;0;;#0;8;NAN
+Bit field;tbl_emerggears;Рукоятки АВАР. ШАССИ : 0 - шасси убраны, 1 - передняя стойка, 2 - основные шасси;139;0;2;0;0;;#0;8;NAN
+Bit field;btn_uap_reset;Кнопка Сброс УАП;139;2;1;0;0;;#0;8;NAN
+Bit field;btn_rvtest;Кнопка Тест;139;3;1;0;0;;#0;8;NAN
+Bit field;tbl_r73cool;Переключатель Охлаждение Р-73;139;4;1;0;0;;#0;8;NAN
+Bit field;tbl_nearfarndb;Переключатель БЛИЖНИЙ- ДАЛЬНИЙ : 0 - БЛИЖНИЙ, 1 - ДАЛЬНИИЙ, 2 - АВТ;139;5;2;0;0;;#0;8;NAN
+Bit field;tbl_gears;Переключатель Шасси : выпущены – 1, убраны – 0;139;7;1;0;0;;#0;8;NAN
+Bit field;btn_rtime;Кнопка время реальное;140;0;1;0;0;;#0;8;NAN
+Bit field;btn_timeflight;Кнопка время полета;140;1;1;0;0;;#0;8;NAN
+Bit field;btn_timesec;Кнопка секундомер;140;2;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_Hop;Потенциометр Опасная высота : LSB=0.1м;141;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_Po;Потенциометр Давление Po : 6000 – min, 8000 - max;143;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_nsc_bright;Потенциометр Яркость НСЦ;145;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_psrbase;Потенциометр Тип цели;147;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_psrpowertp;Потенциометр Усиление ТП;149;0;0;0;0;;#0;8;NAN
+Bit field;tbl_fuel_drain;Переключатель СЛИВ ТОПЛИВА;151;0;1;0;0;;#0;8;NAN
+Bit field;tbl_tks_kp;Переключатель : 0-КП1, 1-КП2, 2-КП3, 3-ПН;151;1;2;0;0;;#0;8;NAN
+Bit field;tbl_spotest;Переключатель Контроль: 2–ручной, 1–нейтраль, 0–автоматический.;151;3;2;0;0;;#0;8;NAN
+Unsigned short integer;rst_spobright;Потенциометр Ночь;152;0;0;0;0;;#0;8;NAN
+Bit field;tbl_tks_rang;Переключатель : КП-0, ВЕДУЩИЙ-1, ВЕДОМЫЙ-2;154;0;2;0;0;;#0;8;NAN
+Bit field;tbl_tks_mode;Переключатель : ОТКЛ-0, ГД-1, ПАРА1-2, ПАРА2-3;154;2;3;0;0;;#0;8;NAN
+Bit field;tbl_pvdheating_res;Переключатель ОБОГРЕВ ПВД РЕЗЕРВ (ППД);154;5;1;0;0;;#0;8;NAN
+Bit field;tbl_pvdheating;Переключатель ОБОГРЕВ ПВД ОСНОВН (ДАУ);154;6;1;0;0;;#0;8;NAN
+Bit field;btn_dir_target;Кнопки ЦЕЛИ : ЦЕЛЬ1-0x001, ... ,ЦЕЛЬ10-0x200;155;0;10;0;0;;#0;8;NAN
+Bit field;btn_dir_enter;Кнопка ВВОД;156;2;1;0;0;;#0;8;NAN
+Bit field;btn_dir_reset;Кнопка СБРОС;156;3;1;0;0;;#0;8;NAN
+Bit field;btn_dir_fighter;Кнопки ИСТРЕБИТЕЛИ : ИСТРЕБИТЕЛЬ1-0x1, ... ,ИСТРЕБИТЕЛЬ4-0x8;156;4;4;0;0;;#0;8;NAN
+Bit field;btn_dir_group;Кнопка ИСТРЕБИТЕЛИ ГР.;157;0;1;0;0;;#0;8;NAN
+Bit field;tbl_dir_fkp;Кнопка ФКП, МЛП :  ОТКЛ-2, АВТ.-1, РУЧН.-0;157;1;2;0;0;;#0;8;NAN
+Bit field;tbl_dir_bit;Кнопка ВСК Ш101;157;3;1;0;0;;#0;8;NAN
+Bit field;btn_nav_button;Кнопки : КНОПКА1-0x001, ... ,КНОПКА0-0x200;158;0;10;0;0;;#0;8;NAN
+Bit field;btn_nav_test;Кнопка КОНТР. РСБН;159;2;1;0;0;;#0;8;NAN
+Bit field;btn_nav_sign;Кнопка ЗНАК;159;3;1;0;0;;#0;8;NAN
+Bit field;btn_nav_pz_lh;Кнопка ПЗ ЛЕВ;159;4;1;0;0;;#0;8;NAN
+Bit field;btn_nav_pz_rh;Кнопка ПЗ ПРАВ;159;5;1;0;0;;#0;8;NAN
+Bit field;btn_navesc;Кнопка СБРОС;159;6;1;0;0;;#0;8;NAN
+Bit field;btn_navcourse180;Кнопка Курс+180;159;7;1;0;0;;#0;8;NAN
+Bit field;btn_nav_nt_manual;Кнопка НТ РУЧН.;160;0;1;0;0;;#0;8;NAN
+Bit field;btn_nav_rm_manual;Кнопка РМ РУЧН.;160;1;1;0;0;;#0;8;NAN
+Bit field;btn_nav_mode;Переключатель РЕЖИМ : ПРОГРАМ.-0, НАВИГ.-1, ПОС.-2, ВСТР.-3, ИЗМ-РЕТР.-4, РЕТР.-5, ИЗМ.-6;160;2;3;0;0;;#0;8;NAN
+Bit field;tbl_navtyperm;Переключатель МАЯК : НЕ НАПР.-0, НАПР.-1;160;5;1;0;0;;#0;8;NAN
+Bit field;tbl_nav_chk_enter;Переключатель :  УПР ЦВМ-0, ВВОД ЧК-1;160;6;1;0;0;;#0;8;NAN
+Bit field;tbl_arktlf;Переключатель ТЛФ/ТЛГ : ТЛФ–0,ТЛГ–1;161;0;1;0;0;;#0;8;NAN
+Bit field;tbl_arkkomp;Переключатель КОМП/АНТ : КОМП-0,АНТ–1;161;1;1;0;0;;#0;8;NAN
+Bit field;btn_ark_test;Кнопка КОНТР.;161;2;1;0;0;;#0;8;NAN
+Bit field;tbl_arkch;Переключатель Канал АРК : Ch1–0, ... ,Ch8–7, ППН–8;161;3;4;0;0;;#0;8;NAN
+Bit field;btn_ikv_repeat;Кнопка ИКВ ПОВТ.;161;7;1;0;0;;#0;8;NAN
+Bit field;btn_navikv1;Кнопка ИКВ ОСН.;162;0;1;0;0;;#0;8;NAN
+Bit field;btn_navikv2;Кнопка ИКВ ДУБЛ.;162;1;1;0;0;;#0;8;NAN
+Bit field;btn_cntrwork;Кнопка Работа : работа - 1 , подготовка - 0;162;2;1;0;0;;#0;8;NAN
+Bit field;btn_navkurrsbn;Кнопка АРК  : РСБН - 1 , АРК – 0;162;3;1;0;0;;#0;8;NAN
+Bit field;btn_psizadmanual;Кнопка КУРС ЗАДАН АВТОМ.-РУЧН : 0 - АВТОМ, 1 - РУЧН;162;4;1;0;0;;#0;8;NAN
+Bit field;btn_mk;Кнопка МК;162;5;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_arkvolume;Потенциометр Громкость АРК;163;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_magdec;Потенциометр Магнитное склонение : (диапазон 0 - 360 град), 0-min, 3600-max;165;0;0;0;0;;#0;8;NAN
+Bit field;btn_pnk_sys_off;Кнопка ОТКЛ. ОТКАЗ. СИСТ.;167;0;1;0;0;;#0;8;NAN
+Bit field;btn_pnk_power;Кнопка ПИТАН. ПНК ВКЛ.;167;1;1;0;0;;#0;8;NAN
+Bit field;btn_pnk_off;Кнопка ОТКЛ. ПНК;167;2;1;0;0;;#0;8;NAN
+Bit field;tbl_sau_m;Переключатель M : 0-M0.9, 1-M1.3, 2-M1.8, 3-M2.16;167;3;2;0;0;;#0;8;NAN
+Bit field;tbl_sau_h;Переключатель H : 0-Н4, 1-Н7, 2-Н11, 3-Н14, 4-Н17;167;5;3;0;0;;#0;8;NAN
+Bit field;tbl_sau_naved_man;Переключатель НАВЕДЕНИЕ : 0-АВТ, 1-РУЧ;168;0;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_Pz;Потенциометр ЗАДАТЧИК Рз : 5255 – min, 8062 - max;169;0;0;0;0;;#0;8;NAN
+Bit field;tgl_spo_mode;Переключатель Режим: 0-Высота 1,5, 1-Высота 8, 2-Высота 16, 3-Высота 30, 4-Тип П,5-Тип З, 6-Тип Х, 7-Тип H, 8-Тип F, 9-Тип С, 10-Тип 1-6;171;0;4;0;0;;#0;8;NAN
+Bit field;tbl_sporeview;Переключатель Обзор;171;4;1;0;0;;#0;8;NAN
+Bit field;tbl_spoauto;Переключатель : 0-диапазон I-II, 1-авто;171;5;1;0;0;;#0;8;NAN
+Bit field;tbl_sps_modul;Переключатель ПОМЕХА РЕЖИМ: 0-РЕЖИМ 1, ... , 8-РЕЖИМ 9;171;6;4;0;0;;#0;8;NAN
+Bit field;btn_sps_pps;Переключатель ЗПС-ППС : 1 - ППС, 0 - ЗПС;172;2;1;0;0;;#0;8;NAN
+Bit field;tbl_trnsmrecv;Переключатель  ПРИЁМ-ПЕРЕДАЧА : 1 - ПЕРЕДАЧА, 0 - ПРИЁМ;172;3;1;0;0;;#0;8;NAN
+Bit field;btn_control;Кнопка КОНТР;172;4;1;0;0;;#0;8;NAN
+Bit field;btn_spovoloff;Кнопка Звук откл : 1-рукоятка регулятора громкости установлена в крайнее левое положение;172;5;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_spovolume;Потенциометр Громкость СПО;173;0;0;0;0;;#0;8;NAN
+Bit field;tbl_illumination_ki;Переключатель ОСВЕЩЕНИЕ КИ-13;175;0;1;0;0;;#0;8;NAN
+Bit field;btn_lamptest;Кнопка Контроль ламп;175;1;1;0;0;;#0;8;NAN
+Bit field;tbl_night;Переключатель День-Ночь: 0-День, 1-Ночь;175;2;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_dinstr_bright;Потенциометр ЯРКОСТЬ ЛАМП НА ДОСКЕ;176;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_instrplac;Потенциометр ОСВЕЩЕНИЕ ПРИБОРОВ: 0-min,...,5-Max;178;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_light_lft_side;Потенциометр ОСВЕЩЕНИЕ ЛЕВОГО БОРТА: 0-min,...,5-Max;180;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_light_rght_side;Потенциометр ОСВЕЩЕНИЕ ПРАВОГО БОТРТА: 0-min,...,5-Max;182;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_floodlight;Потенциометр ЗАЛИВАЮЩИЙ СВЕТ: 0-min,...,5-Max;184;0;0;0;0;;#0;8;NAN
+Bit field;btn_eng_start_lh;Кнопка Запуск Лев. Двигат.;186;0;1;0;0;;#0;8;NAN
+Bit field;btn_eng_start_rh;Кнопка Запуск Прав. Двигат.;186;1;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_scroll_lh;Переключатель Прокрутка лев : 0-СТАРТЕРА, 1-ДВИГАТЕЛЯ, 2-ЗАПУСК;186;2;2;0;0;;#0;8;NAN
+Bit field;tbl_eng_scroll_rh;Переключатель Прокрутка прав : 0-СТАРТЕРА, 1-ДВИГАТЕЛЯ, 2-ЗАПУСК;186;4;2;0;0;;#0;8;NAN
+Bit field;btn_eng_stop_lh;Кнопка Стоп двиг. лев;186;6;1;0;0;;#0;8;NAN
+Bit field;btn_eng_stop_rh;Кнопка Стоп двиг. прав;186;7;1;0;0;;#0;8;NAN
+Bit field;tbl_anti_ice;Переключатель ПРОТИВООБЛЕД. : 0 - РУЧН, 1 - АВТ, 2 - ОТКЛ;187;0;2;0;0;;#0;8;NAN
+Bit field;tbl_auto_dross_ab;Переключатель АВТ. ДРОСС. ФОРСАЖА;187;2;1;0;0;;#0;8;NAN
+Bit field;tbl_aeronautclight;Переключатель АНО  : пробл – 3, 100% - 2 , 30%– 1, откл-0, 60%– 4;187;3;3;0;0;;#0;8;NAN
+Bit field;tbl_gen_ac_off_lh;Переключатель ОТКЛ. ПРИВОДА ГЕНЕР. ЛЕВ;187;6;1;0;0;;#0;8;NAN
+Bit field;tbl_gen_ac_off_rh;Переключатель ОТКЛ. ПРИВОДА ГЕНЕР. ПРАВ;187;7;1;0;0;;#0;8;NAN
+Bit field;tbl_akk1;Переключатель Аккум. 1;188;0;1;0;0;;#0;8;NAN
+Bit field;tbl_akk2;Переключатель Аккум. 2;188;1;1;0;0;;#0;8;NAN
+Bit field;tbl_aer_power;Переключатель АЭР. ПИТАНИЕ;188;2;1;0;0;;#0;8;NAN
+Bit field;tbl_pto1;Переключатель ПРЕОБРАЗ. 1;188;3;1;0;0;;#0;8;NAN
+Bit field;tbl_pto2;Переключатель ПРЕОБРАЗ. 2;188;4;1;0;0;;#0;8;NAN
+Bit field;tbl_gen_ac_lh;Переключатель Генератор ~ лев.;188;5;1;0;0;;#0;8;NAN
+Bit field;tbl_gen_ac_rh;Переключатель Генератор ~ прав.;188;6;1;0;0;;#0;8;NAN
+Bit field;tbl_reserv_pvd;Переключатель РЕЗЕРВ ПВД;189;0;1;0;0;;#0;8;NAN
+Bit field;tbl_escape;Переключатель СБРОС ФОНАРЯ;189;1;1;0;0;;#0;8;NAN
+Bit field;tbl_sysekran;Переключатель ПИТАНИЕ ЭКРАН;189;2;1;0;0;;#0;8;NAN
+Bit field;tbl_sysradio1;Переключатель Радио УКВ;189;3;1;0;0;;#0;8;NAN
+Bit field;tbl_sysradio2;Переключатель Радио КВ;189;4;1;0;0;;#0;8;NAN
+Bit field;tbl_syssosro;Переключатель ОПОЗНАВАН;189;5;1;0;0;;#0;8;NAN
+Bit field;tbl_sysindic;Переключатель ПИТАНИЕ ИНДИКАЦ.;189;6;1;0;0;;#0;8;NAN
+Bit field;tbl_sysops;Переключатель ПИТАНИЕ ОПС;189;7;1;0;0;;#0;8;NAN
+Bit field;tbl_sysnaved;Переключатель ПИТАНИЕ НАВЕДЕН.;190;0;1;0;0;;#0;8;NAN
+Bit field;tbl_sysweapon;Переключатель ПИТАНИЕ СУО, ОБОРОНА;190;1;1;0;0;;#0;8;NAN
+Bit field;tbl_aso_mode;Переключатель ЗАЛП ЛТЦ : 0-ОТКЛ, 1-'1', 2-'2', 3-'3';191;3;2;0;0;;#0;8;NAN
+Bit field;btn_ltc_jet;Кнопка СБРОС;191;5;1;0;0;;#0;8;NAN
+Bit field;btn_aso_stop;Кнопка СТОП;191;6;1;0;0;;#0;8;NAN
+Bit field;btn_aso_test;Кнопка КОНТР;191;7;1;0;0;;#0;8;NAN
+Bit field;tbl_ltc_emerg_jet;Переключатель АВАР. СБРОС;192;0;1;0;0;;#0;8;NAN
+Bit field;btn_sroerase;Кнопка Стирание;192;1;1;0;0;;#0;8;NAN
+Bit field;tbl_srosos;Переключатель Бедствие;192;2;1;0;0;;#0;8;NAN
+Bit field;tbl_sro_kompl;Переключатель : 0-'1', 1-'2';192;3;1;0;0;;#0;8;NAN
+Bit field;tbl_workreserv;Переключатель Рабочий/Запас : Рабочий – 0, Запас – 1;192;4;1;0;0;;#0;8;NAN
+Bit field;tbl_srzo;Переключатель АВТ/КД/+-15/КП : АВТ – 0, КД – 1, +-15 – 2,КП - 3;192;5;3;0;0;;#0;8;NAN
+Bit field;tbl_soidentsys;Переключатель : 0-ГОТОВ, 1-РСП, 2-УВД, 3-УВД-М, 4-П-35, 5-БАН;193;0;3;0;0;;#0;8;NAN
+Bit field;btn_sosign;Кнопка Знак;193;3;1;0;0;;#0;8;NAN
+Bit field;btn_cntrso;Кнопка контроль СО;193;4;1;0;0;;#0;8;NAN
+Bit field;btn_srzohigh;Кнопка ВЫСОКОЕ;193;5;1;0;0;;#0;8;NAN
+Bit field;tbl_srorequest;Переключатель Запрос I/II/III-1/III-2 : I–3, II–2, III-1–1, III-2–0;193;6;3;0;0;;#0;8;NAN
+Bit field;tbl_aso_reg;Переключатель ИНТЕРВАЛ : 0-ОТКЛ, 1-ДО, 2-ДО1, 3-ДО2, 4-ДО3, 5-=, 6-ЛТЦ1, 7-ЛТЦ2, 8-ЛТЦ3;194;1;4;0;0;;#0;8;NAN
+Bit field;tbl_acdc_test;Переключатель Контр.Напряж : 0-откл, 1-Лев., 2-Прав.;195;0;2;0;0;;#0;8;NAN
+Bit field;tbl_pyroseat1;Переключатель Пиропатр. кресла 1;195;2;1;0;0;;#0;8;NAN
+Bit field;tbl_pyroseat2;Переключатель Пиропатр. кресла 2;195;3;1;0;0;;#0;8;NAN
+Bit field;tbl_sdu1_test;Переключатель ПРОВЕРКА 1 СДУ : 1-вверх, 2-вниз;195;4;2;0;0;;#0;8;NAN
+Bit field;tbl_sdu2_test;Переключатель ПРОВЕРКА 2 СДУ;195;6;1;0;0;;#0;8;NAN
+Bit field;btn_russauoff;Кнопка Выключения режимов САУ;196;0;1;0;0;;#0;8;NAN
+Bit field;tbl_rustrim;Переключатель Триммер 0-нетраль, 1-вверх, 2-вправо, 3-вниз, 4- влево;196;1;3;0;0;;#0;8;NAN
+Bit field;btn_rushorz;Кнопка Приведение к горизонту;196;4;1;0;0;;#0;8;NAN
+Bit field;btn_rusku;Кнопка нажатия на кнюппель;196;5;1;0;0;;#0;8;NAN
+Bit field;tbl_rus_mode;Переключатель Выбор режима : 1-Д БОЙ, 0-Б БОЙ;196;6;1;0;0;;#0;8;NAN
+Bit field;btn_rusbk;Гашетка ПОДВЕСКИ;196;7;1;0;0;;#0;8;NAN
+Bit field;btn_rusno;Гашетка ВПУ;197;0;1;0;0;;#0;8;NAN
+Bit field;btn_russauofftrig;Гашетка выкл. реж. САУ;197;1;1;0;0;;#0;8;NAN
+Bit field;btn_rusbrake;Гашетка СТАРТ. ТОРМОЗ;197;2;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_brake_left;Потециометр Основной тормоз левый;198;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_brake_right;Потециометр Основной тормоз правый;200;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_ruskuhorz;Потециометр Кнюппель управления стробом по горизонтали, 0 - крайнее левое положение;202;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_ruskuvert;Потециометр Кнюппель управления стробом по вертикали, 0 - крайнее положение вперед;204;0;0;0;0;;#0;8;NAN
+Bit field;rk_cocpit_live;Кабина подключена;206;0;1;0;0;;#0;8;NAN
+Bit field;rk_emergsimoff;РК кнопка аварийного отключения тренажера на РМИ;206;1;1;0;0;;#0;8;NAN
+Bit field;rk_simoff;РК кнопка отключения тренажера на РМИ;206;2;1;0;0;;#0;8;NAN
+Bit field;btn_monokl;РК выброс монокля НВУ;206;3;1;0;0;;#0;8;NAN
+Bit field;rk_startup_vc;РК признак приведения виртуальной кабины в исходное сослтояние;206;4;1;0;0;;#0;8;NAN
+Bit field;rk_suz_on;РК загрузка вкл.;206;5;1;0;0;;#0;8;NAN
+Bit field;rk_canopy_down;РК фонарь закрыт концевик;206;6;1;0;0;;#0;8;NAN
+Unsigned short integer;FrameCountSUZCtrl;FrameCount от СУЗ;210;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_tet;Датчик положения РУС по тангажу: 0 - 65535 (0 - пикирование 0xffff - кабрирование);212;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_gam;Датчик положения РУС по крену: 0 - 65535 (0 - ручка влево  0xffff - ручка вправо);214;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_yaw;Датчик положения педалей:  0 - 65535 (0 - левая педаль до упора,0xffff - правая педаль до упора);216;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_dptrimtang;Датчик положения триммера танга (АЦП)   0 - 65535 (0 - ручка вперед, 0xffff - ручка назад);218;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_dptrimkren;Датчик положения триммера крена (АЦП)  0 - 65535 (0xffff - ручка влево, 0 - ручка вправо);220;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_dptrimkurs;Датчик положения триммера курса (АЦП)  0 - 65535 (0 - левая педаль вперед,0xffff - правая педаль вперед);222;0;0;0;0;;#0;8;NAN
+Bit field;Ispr_Tng;Исправность приводов по тангажу;224;0;1;0;0;;#0;8;NAN
+Bit field;Ispr_Krn;Исправность приводов по крену;224;1;1;0;0;;#0;8;NAN
+Bit field;Ispr_Kur;Исправность приводов педалей;224;2;1;0;0;;#0;8;NAN
+Bit field;Ispr_Tng2;Исправность приводов по тангажу;224;3;1;0;0;;#0;8;NAN
+Bit field;Ispr_Krn2;Исправность приводов по крену;224;4;1;0;0;;#0;8;NAN
+Bit field;Ispr_Kur2;Исправность приводов педалей;224;5;1;0;0;;#0;8;NAN
+Bit field;Ispr_Opora;Исправность Опорного напряжения;224;6;1;0;0;;#0;8;NAN
+DWORD;time_work_sim;Время наработки тренажера в секундах;270;0;0;0;0;;#0;8;NAN
+Bit field;btn_seat_current;Кнопка Кресло под током;274;0;1;0;0;;#0;8;NAN
+Bit field;btn_control_konz;Кнопка Контроль концевых выключателей;274;1;1;0;0;;#0;8;NAN
+Bit field;tbl_control_vz_lh;Переключатель Контроль воздухозаборника левого;274;2;1;0;0;;#0;8;NAN
+Bit field;tbl_control_vz_rh;Переключатель Контроль воздухозаборника правого;274;3;1;0;0;;#0;8;NAN
+Bit field;btn_control_gear;Кнопка Контроль цепи шасси;274;4;1;0;0;;#0;8;NAN
+Bit field;btn_control_ind;Кнопка Контроль уст. инд.;274;5;1;0;0;;#0;8;NAN
+Bit field;btn_control_naved;Кнопка Контроль наведения;274;6;1;0;0;;#0;8;NAN
+Bit field;btn_ritest;Кнопка РИ проверка;274;7;1;0;0;;#0;8;NAN
+Bit field;rk_brk1_live;БРК1 Инф Исправен;275;0;1;0;0;;#0;8;NAN
+Bit field;rk_brk2_live;БРК2 Инф Исправен;275;1;1;0;0;;#0;8;NAN
+Bit field;rk_brk3_live;БРК3 Инф Исправен;275;2;1;0;0;;#0;8;NAN
+Bit field;rk_n001_56_live;Пульт Н001-56 Инф Исправен;275;3;1;0;0;;#0;8;NAN
+Bit field;rk_b7_1_live;Пульт Б7-1 Инф Исправен;275;4;1;0;0;;#0;8;NAN
+Bit field;rk_b7_2_live;Пульт Б7-2 Инф Исправен;275;5;1;0;0;;#0;8;NAN
+Bit field;rk_g6_16_live;Пульт Г6-16 Инф Исправен;275;6;1;0;0;;#0;8;NAN
+Bit field;rk_pu_187_1_live;Пульт ПУ-187-1 Инф Исправен;275;7;1;0;0;;#0;8;NAN
+Bit field;rk_pu_187_2_live;Пульт ПУ-187-2 Инф Исправен;276;0;1;0;0;;#0;8;NAN
+Bit field;rk_be_1_live;Блок энкодеров 1 Инф Исправен;276;1;1;0;0;;#0;8;NAN
+Bit field;rk_be_2_live;Блок энкодеров 2 Инф Исправен;276;2;1;0;0;;#0;8;NAN
+Bit field;rk_gps_live;Trimble-1000DC Инф Исправен;276;3;1;0;0;;#0;8;NAN
+Bit field;rk_pdz_live;ПДЗ Инф Исправен;276;4;1;0;0;;#0;8;NAN
+Bit field;rk_ki13_live;КИ-13 Инф Исправен;276;5;1;0;0;;#0;8;NAN
+Bit field;tbl_saulink_kab2;Переключатель Связь САУ-СДУ;286;0;1;1;0;;;8;NAN
+Bit field;tbl_sduhardlink_kab2;Переключатель Жесткая связь;286;1;1;0;0;;#0;8;NAN
+Bit field;btn_sduchannel_kab2;Кнопки сброс отказа канала СДУ : 1ch-1, 2ch-2, 3ch-4 ,4ch-8;286;2;4;0;0;;#0;8;NAN
+Bit field;tbl_sdudampgam_kab2;Переключатель ДЕМПФЕР КРЕН;286;6;1;0;0;;#0;8;NAN
+Bit field;tbl_sdudampyaw_kab2;Переключатель ДЕМПФЕР КУРС;286;7;1;0;0;;#0;8;NAN
+Bit field;tbl_sdumode_kab2;Переключатель АВТ-0, ПОЛЕТ-1, ПОСАДКА-2;287;0;2;0;0;;#0;8;NAN
+Bit field;btn_puemergjet_kab2;Переключатель Аварийный сброс;288;0;1;0;0;;#0;8;NAN
+Bit field;btn_puemerglaunch_kab2;Переключатель Аварийный пуск;288;1;1;0;0;;#0;8;NAN
+Bit field;btn_ban_operation_kab2;Кнопки ЗАПРЕТ РАБОТЫ;288;2;1;0;0;;#0;8;NAN
+Bit field;tbl_netintakeopen_kab2;Переключатель СЕТКИ ВОЗД. ЗАБ.: 0 - ОТКР, 1 - АВТ;288;3;1;0;0;;#0;8;NAN
+Bit field;tbl_light_kab2;Переключатель Фары : рулеж - 0, посадка – 1, откл - 2;288;4;2;0;0;;#0;8;NAN
+Bit field;tbl_emergaboff_lh_kab2;Переключатель АВАР. ОТКЛ. ФОРСАЖА ЛЕВ. ДВИГАТЕЛЯ;289;0;1;0;0;;#0;8;NAN
+Bit field;tbl_emergaboff_rh_kab2;Переключатель АВАР. ОТКЛ. ФОРСАЖА ПРАВ. ДВИГАТЕЛЯ;289;1;1;0;0;;#0;8;NAN
+Bit field;tbl_reserveintake_lh_kab2;Переключатель ЛЕВ. ВОЗД. ЗАБ. : РЕЗЕРВ-1, АВТ-2, РУЧ-0;289;2;2;0;0;;#0;8;NAN
+Bit field;tbl_reserveintake_rh_kab2;Переключатель ПРАВ. ВОЗД. ЗАБ. : РЕЗЕРВ-1, АВТ-2, РУЧ-0;289;4;2;0;0;;#0;8;NAN
+Bit field;tbl_leading_edge_kab2;Переключатель НОСКИ КРЫЛА : АВТ-2, ВЫПУЩЕНЫ-1, УБРАНЫ-0;289;6;2;0;0;;#0;8;NAN
+Bit field;tbl_flapper_rudder_kab2;Переключатель ФЛАПЕР. АВТ.;290;0;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_fuelstop_lh_kab2;Переключатель Перекр. кран лев.: 1 - закрыт., 0 - открыт.;290;1;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_fuelstop_rh_kab2;Переключатель Перекр. кран прав. : 1 - закрыт., 0 - открыт.;290;2;1;0;0;;#0;8;NAN
+Bit field;btn_fireext_lh_kab2;Кнопка Огнетуш.Лев.;290;3;1;0;0;;#0;8;NAN
+Bit field;btn_fireext_rh_kab2;Кнопка Огнетуш.Прав.;290;4;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_airstart_lh_kab2;Переключатель Дубл. запуск в водухе лев. дв.;290;5;1;0;0;;#0;8;NAN
+Bit field;tbl_eng_airstart_rh_kab2;Переключатель Дубл. запуск в водухе прав. дв.;290;6;1;0;0;;#0;8;NAN
+Bit field;tbl_flaps_kab2;Переключатель Закрылки : 1 - выпущены, 0 - убраны;290;7;1;0;0;;#0;8;NAN
+Bit field;tbl_spu_res_spu_kab2;Переключатель РЕЗЕРВ. СПУ;291;0;1;0;0;;#0;8;NAN
+Bit field;tbl_spu_res_rs_kab2;Переключатель РЕЗЕРВ. РС;291;1;1;0;0;;#0;8;NAN
+Bit field;tbl_spu_emerg_rx_kab2;Переключатель АВАР. ПРМ;291;2;1;0;0;;#0;8;NAN
+Bit field;tbl_spu_ark_rsbn_kab2;Переключатель АРК. РСБН;291;3;1;0;0;;#0;8;NAN
+Bit field;tbl_rs2_tx_kab2;Переключатель ПРД : УКВ-0, КВ-1;291;4;1;0;0;;#0;8;NAN
+Bit field;tbl_rs2_ch_kab2;Переключатель Каналы РС-2 (КВ)  : '1'-1 канал,...,'20'-20 канал;291;5;5;0;0;;#0;8;NAN
+Bit field;tbl_rs1_ch_kab2;Переключатель Каналы РС-1 (УКВ) : '1'-1 канал,...,'20'-20 канал;292;2;5;0;0;;#0;8;NAN
+Bit field;tbl_rs1_nb_kab2;Переключатель ПШ;292;7;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_rs2_volume_kab2;Потенциометр Громкость РС-КВ;293;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_rs2_nb_kab2;Потенциометр ПШ РС-2;295;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_rs1_volume_kab2;Потенциометр Громкость РС-УКВ;297;0;0;0;0;;#0;8;NAN
+Bit field;tbl_curtain_kab2;Переключатель ШТОРКА : 0 - ОТКРЫТА, 1 - ЗАКРЫТА;299;0;1;0;0;;#0;8;NAN
+Bit field;btn_ctrl_indication_kab2;Кнопка КОНТРОЛЬ ИНДИКАЦИЯ УСТ;299;1;1;0;0;;#0;8;NAN
+Bit field;tbl_rs2_nb_off_kab2;РК ПШ РС-2(КВ) откл.;299;2;1;0;0;;#0;8;NAN
+Bit field;tbl_setting_r_up_kab2;Кнопка УСТАНОВКА Р вверх;302;0;1;0;0;;#0;8;NAN
+Bit field;tbl_setting_r_down_kab2;Кнопка УСТАНОВКА Р вниз;302;1;1;0;0;;#0;8;NAN
+Bit field;tbl_ctrl_t_kab2;Кнопка КОНТРОЛЬ Т;302;2;1;0;0;;#0;8;NAN
+Bit field;tbl_max_zero_kab2;Кнопка МАКС НУЛЬ;302;3;1;0;0;;#0;8;NAN
+Bit field;btn_chuterelease_kab2;Кнопка Выпуск парашюта;303;0;1;0;0;;#0;8;NAN
+Bit field;btn_chutejet_kab2;Кнопка Сброс парашюта;303;1;1;0;0;;#0;8;NAN
+Bit field;rst_suitvent_kab2;ВЕНТИЛ.ОДЕЖДЫ : 0 - закрыто, 1 - открыто;303;2;1;0;0;;#0;8;NAN
+Bit field;tbl_ctrl_pres_kab2;Переключатель КОНТР ДАВЛ;303;3;1;0;0;;#0;8;NAN
+Bit field;tbl_oxy100_kab2;Переключатель 100% О2;303;4;1;0;0;;#0;8;NAN
+Bit field;tbl_oxyemergon_kab2;Переключатель Авар. вкл.;303;5;1;0;0;;#0;8;NAN
+Bit field;tbl_oxyopen_kab2;Кислород летчика: 0-закрыто ,1-открыто;303;6;1;0;0;;#0;8;NAN
+Bit field;tbl_ctrl_o2_vkk_kab2;Переключатель Контроль о2 в ВКК;303;7;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_ctrl_press;Потенциометр КОНТР ДАВЛ;304;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_emergbrake_kab2;Потенциометр рукоятки АВАР. ТОРМ;306;0;0;0;0;;#0;8;NAN
+Bit field;btn_rudradio_kab2;Кнопка Рация;308;0;1;0;0;;#0;8;NAN
+Bit field;btn_rudairbrake_kab2;Кнопка Тормозные щитки : 1 - выпуск, 0 - уборка;308;1;1;0;0;;#0;8;NAN
+Bit field;btn_spu_kab2;Кнопка СПУ;308;2;1;0;0;;#0;8;NAN
+Bit field;tbl_canopy_kab2;Переключатель Фонарь : открыт  - 2, приоткрыт – 1, закрыт - 0;308;3;2;0;0;;#0;8;NAN
+Unsigned short integer;rst_rudlh_kab2;Потенциометр РУД левый;309;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_rudrh_kab2;Потенциометр РУД правый;311;0;0;0;0;;#0;8;NAN
+Bit field;tbl_flaps_prib_kab2;Переключатель ЗАКРЫЛКИ;313;0;1;0;0;;#0;8;NAN
+Bit field;tbl_chassis_grid_kab2;Переключатель ШАССИ СЕТКИ ВОЗД ЗАБ;313;1;1;0;0;;#0;8;NAN
+Bit field;tbl_wheel_ctrl_kab2;Переключатель УПР КОЛЕСОМ : 0 - 1КАБ, 1 - 2КАБ, 2 - ОТКЛ;313;2;2;0;0;;#0;8;NAN
+Bit field;tbl_trim_brake_flap_kab2;Переключатель ТРИММЕРЫ ТОРМ ЩИТОК;313;4;1;0;0;;#0;8;NAN
+Bit field;tbl_sdu_kab2;Переключатель СДУ;313;5;1;0;0;;#0;8;NAN
+Bit field;tbl_pnk_kab2;Переключатель ПНК;313;6;1;0;0;;#0;8;NAN
+Bit field;btn_radio_upr_kab2;Кнопка РАДИО УПР;313;7;1;0;0;;#0;8;NAN
+Bit field;tbl_panel_air_intake_kab2;Переключатель ПАНЕЛИ ВОЗД ЗАБ;314;0;1;0;0;;#0;8;NAN
+Bit field;tbl_ust_kab2;Переключатель УСТ;314;1;1;0;0;;#0;8;NAN
+Bit field;btn_cso_kab2;Кнопка - лампа Смотри табло;314;2;1;0;0;;#0;8;NAN
+Bit field;tbl_ipvlabel_kab2;Переключатель МЕТКА-ТРАССА : 0 - метка, 1 - трасса;314;3;1;0;0;;#0;8;NAN
+Bit field;tbl_ipvtkt_kab2;Переключатель ТАКТ-ДУБЛ : 0 - дублирование, 1 - тактика;314;4;1;0;0;;#0;8;NAN
+Bit field;btn_kpparr_kab2;Кнопка Арретир;315;0;1;0;0;;#0;8;NAN
+Bit field;btn_pnptest_kab2;Кнопка Тест ПНП;315;1;1;0;0;;#0;8;NAN
+Bit field;btn_hydro_akk_test_kab2;Кнопка КОНТР ГИДРОАК;315;2;1;0;0;;#0;8;NAN
+Bit field;tbl_trimrp_kab2;Переключатель Триммер РH : влево - 1, нейтраль - 0, вправо - 2;315;3;2;2;0;;;8;NAN
+Bit field;btn_uap_reset_kab2;Кнопка Сброс УАП;315;5;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_da_200_kab2;Потенциометр ДА-200;316;0;0;0;0;;#0;8;NAN
+Short integer;rst_kpptet_kab2;Потенциометр кремальеры устатановки нуля шкалы тангажа : (диапазон -90.0 - +90.0 град), -900-min, 900-max;318;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_pnpzpu_kab2;Потенциометр заданного путевого угла  : (диапазон 0 - 360 град), 0-min, 3600-max;320;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_pnpzk_kab2;Потенциометр заданного курса  : (диапазон 0 - 360 град), 0-min, 3600-max;322;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_klin_lh_kab2;Потенциометр КЛИН ВЗ лев;324;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_klin_rh_kab2;Потенциометр КЛИН ВЗ прав;326;0;0;0;0;;#0;8;NAN
+Bit field;tbl_emerggears_kab2;Рукоятки АВАР. ШАССИ : 0 - шасси убраны, 1 - передняя стойка, 2 - основные шасси;328;0;2;0;0;;#0;8;NAN
+Bit field;btn_rtime_kab2;Кнопка время реальное;328;2;1;0;0;;#0;8;NAN
+Bit field;btn_timeflight_kab2;Кнопка время полета;328;3;1;0;0;;#0;8;NAN
+Bit field;btn_timesec_kab2;Кнопка секундомер;328;4;1;0;0;;#0;8;NAN
+Bit field;tbl_nearfarndb_kab2;Переключатель БЛИЖНИЙ- ДАЛЬНИЙ : 0 - БЛИЖНИЙ, 1 - ДАЛЬНИИЙ, 2 - АВТ;328;5;2;0;0;;#0;8;NAN
+Bit field;tbl_gears_kab2;Переключатель Шасси : выпущены – 1, убраны – 0;328;7;1;1;0;;;8;NAN
+Bit field;btn_rvtest_kab2;Кнопка Тест;329;0;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_Po_kab2;Потенциометр Давление Po : 6000 – min, 8000 - max;330;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_Hop_kab2;Потенциометр Опасная высота : LSB=0.1м,;332;0;0;0;0;;#0;8;NAN
+Bit field;tbl_simulation_ils_kab2;Переключатель ИМИТАЦИЯ ОТКАЗОВ ИЛС;334;0;1;0;0;;#0;8;NAN
+Bit field;tbl_simulation_ipv_kab2;Переключатель ИМИТАЦИЯ ОТКАЗОВ ИПВ;334;1;1;0;0;;#0;8;NAN
+Bit field;tbl_fail_sau_kab2;Переключатель отказов САУ: 0-ОТКЛ,1-ТАНГАЖ,2-КРЕН,3-ПИКИР,4-КАБРИР,5-КРЕН ЛЕВ,6-КРЕНПРАВ,7-dK,8-DFiK,9-dT,10-DFiТ,11-nу тек;335;0;4;0;0;;#0;8;NAN
+Bit field;tbl_fail_pnp_kab2;Переключатель отказов ПНП: 0-ОТКЛ,1-Пси TEK,2-Пси зад,3-Д,4-А/КУР,5-ИКВ,6-НВ,7-СВС,8-А,9-Д,10-Ек,11-Ег;335;4;4;0;0;;#0;8;NAN
+Bit field;btn_fail_reset_kab2;Кнопка СБРОС;336;0;1;0;0;;#0;8;NAN
+Bit field;btn_turn_on_pio_kab2;Кнопка ВКЛ ПИО;336;1;1;0;0;;#0;8;NAN
+Bit field;btn_enter_fail_kab2;Кнопка ВВОД ОТКАЗ;336;2;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_recov_psi_a_kab2;Потенциометр УВОД (Курс, А) [0 - 3600];337;0;0;0;0;;#0;8;NAN
+Bit field;btn_nav_button_kab2;Кнопки : КНОПКА1-0x001, ... ,КНОПКА0-0x200;339;0;10;0;0;;#0;8;NAN
+Bit field;btn_nav_test_kab2;Кнопка КОНТР. РСБН;340;2;1;0;0;;#0;8;NAN
+Bit field;btn_nav_sign_kab2;Кнопка ЗНАК;340;3;1;0;0;;#0;8;NAN
+Bit field;btn_nav_pz_lhv_kab2;Кнопка ПЗ ЛЕВ;340;4;1;0;0;;#0;8;NAN
+Bit field;btn_nav_pz_rh_kab2;Кнопка ПЗ ПРАВ;340;5;1;0;0;;#0;8;NAN
+Bit field;btn_navesc_kab2;Кнопка СБРОС;340;6;1;0;0;;#0;8;NAN
+Bit field;btn_navcourse180_kab2;Кнопка Курс+180;340;7;1;0;0;;#0;8;NAN
+Bit field;btn_nav_nt_manual_kab2;Кнопка НТ РУЧН.;341;0;1;0;0;;#0;8;NAN
+Bit field;btn_nav_rm_manual_kab2;Кнопка РМ РУЧН.;341;1;1;0;0;;#0;8;NAN
+Bit field;btn_nav_mode_kab2;Переключатель РЕЖИМ : ПРОГРАМ.-0, НАВИГ.-1, ПОС.-2, ВСТР.-3, ИЗМ-РЕТР.-4, РЕТР.-5, ИЗМ.-6;341;2;3;0;0;;#0;8;NAN
+Bit field;tbl_navtyperm_kab2;Переключатель МАЯК : НЕ НАПР.-0, НАПР.-1;341;5;1;0;0;;#0;8;NAN
+Bit field;tbl_nav_chk_enter_kab2;Переключатель :  УПР ЦВМ-0, ВВОД ЧК-1;341;6;1;0;0;;#0;8;NAN
+Bit field;tbl_arktlf_kab2;Переключатель ТЛФ/ТЛГ : ТЛФ–0,ТЛГ–1;342;0;1;0;0;;#0;8;NAN
+Bit field;tbl_arkkomp_kab2;Переключатель КОМП/АНТ : КОМП-0,АНТ–1;342;1;1;0;0;;#0;8;NAN
+Bit field;btn_ark_test_kab2;Кнопка КОНТР.;342;2;1;0;0;;#0;8;NAN
+Bit field;tbl_arkch_kab2;Переключатель Канал АРК : Ch1–0, ... ,Ch8–7, ППН–8;342;3;4;0;0;;#0;8;NAN
+Bit field;btn_ikv_repeat_kab2;Кнопка ИКВ ПОВТ.;342;7;1;0;0;;#0;8;NAN
+Bit field;btn_navikv1_kab2;Кнопка ИКВ ОСН.;343;0;1;0;0;;#0;8;NAN
+Bit field;btn_navikv2_kab2;Кнопка ИКВ ДУБЛ.;343;1;1;0;0;;#0;8;NAN
+Bit field;btn_cntrwork_kab2;Кнопка Работа : работа - 1 , подготовка - 0;343;2;1;0;0;;#0;8;NAN
+Bit field;btn_navkurrsbn_kab2;Кнопка АРК  : РСБН - 1 , АРК – 0;343;3;1;0;0;;#0;8;NAN
+Bit field;btn_psizadmanual_kab2;Кнопка КУРС ЗАДАН АВТОМ.-РУЧН : 0 - АВТОМ, 1 - РУЧН;343;4;1;0;0;;#0;8;NAN
+Bit field;btn_mk_kab2;Кнопка МК;343;5;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_arkvolume_kab2;Потенциометр Громкость АРК;344;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_magdec_kab2;Потенциометр Магнитное склонение : (диапазон 0 - 360 град), 0-min, 3600-max;346;0;0;0;0;;#0;8;NAN
+Bit field;btn_lamptest_kab2;Кнопка Контроль ламп;348;0;1;0;0;;#0;8;NAN
+Bit field;tbl_night_kab2;Переключатель День-Ночь: 0-День, 1-Ночь;348;1;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_dinstr_bright_kab2;Потенциометр ЯРКОСТЬ ЛАМП НА ДОСКЕ;349;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_instrplac_kab2;Потенциометр ОСВЕЩЕНИЕ ПРИБОРОВ: 0-min,...,5-Max;351;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_light_lft_side_kab2;Потенциометр ОСВЕЩЕНИЕ ЛЕВОГО БОРТА: 0-min,...,5-Max;353;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_light_rght_side_kab2;Потенциометр ОСВЕЩЕНИЕ ПРАВОГО БОТРТА: 0-min,...,5-Max;355;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_floodlight_kab2;Потенциометр ЗАЛИВАЮЩИЙ СВЕТ: 0-min,...,5-Max;357;0;0;0;0;;#0;8;NAN
+Bit field;tbl_escape_kab2;Переключатель СБРОС ФОНАРЯ;359;1;1;0;0;;#0;8;NAN
+Bit field;tbl_srosos_kab2;Переключатель Бедствие;359;2;1;0;0;;#0;8;NAN
+Bit field;btn_sroerase_kab2;Кнопка Стирание;359;3;1;0;0;;#0;8;NAN
+Bit field;tbl_spotest_kab2;Переключатель Контроль: 2–ручной, 1–нейтраль, 0–автоматический.;359;4;2;0;0;;#0;8;NAN
+Bit field;btn_ind_on_kab2;Кнопка ВКЛЮЧЕНИЕ ИНДИКАЦИИ;359;6;1;0;0;;#0;8;NAN
+Bit field;btn_stop_engine_l_kab2;Кнопка СТОП ДВИГАТЕЛЕЙ ЛЕВЫЙ;359;7;1;0;0;;#0;8;NAN
+Bit field;btn_stop_engine_r_kab2;Кнопка СТОП ДВИГАТЕЛЕЙ ПРАВЫЙ;360;0;1;0;0;;#0;8;NAN
+Bit field;tbl_sim_fail_pvd_kab2;Переключатель ИМИТАТОР ОТКАЗА ПВД ПОВЕРНИ : 0 - ОТКАЗ СНЯТ, 1 - ОТКАЗ ВВЕДЁН, 2-ПРОМЕЖУТ;360;1;2;0;0;;#0;8;NAN
+Unsigned short integer;rst_spobright_kab2;Потенциометр Ночь;361;0;0;0;0;;#0;8;NAN
+Bit field;btn_russauoff_kab2;Кнопка Выключения режимов САУ;363;0;1;0;0;;#0;8;NAN
+Bit field;tbl_rustrim_kab2;Переключатель Триммер 0-нетраль, 1-вверх, 2-вправо, 3-вниз, 4- влево;363;1;3;0;0;;#0;8;NAN
+Bit field;btn_rushorz_kab2;Кнопка Приведение к горизонту;363;4;1;0;0;;#0;8;NAN
+Bit field;btn_rus_dis_chassis_kab2;Кнопка РАСТОРМАЖИВАНИЕ КОЛЁС;363;5;1;0;0;;#0;8;NAN
+Bit field;btn_rusbrake_kab2;Гашетка СТАРТ. ТОРМОЗ;363;6;1;0;0;;#0;8;NAN
+Unsigned short integer;rst_brake_left_kab2;Потециометр Основной тормоз левый;365;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_brake_right_kab2;Потециометр Основной тормоз правый;367;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_vol_spu_kab2;Потенциометр Громкость СПУ;369;0;0;0;0;;#0;8;NAN
+Unsigned short integer;rst_ipvbright_kab2;Потенциометр Яркость ИПВ;371;0;0;0;0;;#0;8;NAN
+Bit field;btn_seat_current_kab2;Кнопка Кресло под током;373;0;1;0;0;;#0;8;NAN
+Bit field;btn_control_konz_kab2;Кнопка Контроль концевых выключателей;373;1;1;0;0;;#0;8;NAN
+Char;;===============ИНДИКАТОРЫ===============;448;0;0;0;0;;#0;8;NAN
+Bit field;lmp_purczone;Лампы Центр зоны : 1-'ЦЗ<-', 2-'ЦЗ^', 4-'ЦЗ->';449;0;3;0;0;;#0;8;NAN
+Bit field;lmp_saulanding;Кнопка – лампа Посадка;450;0;1;0;0;;#0;8;NAN
+Bit field;lmp_sauhrv;Кнопка – лампа Нрв;450;1;1;0;0;;#0;8;NAN
+Bit field;lmp_sauaiming;Кнопка – лампа Наведение;450;2;1;0;0;;#0;8;NAN
+Bit field;lmp_sauvert;Кнопка – лампа Верт;450;3;1;0;0;;#0;8;NAN
+Bit field;lmp_saunav;Кнопка – лампа Навигация;450;4;1;0;0;;#0;8;NAN
+Bit field;lmp_saustabh;Кнопка – лампа Стабилизация высоты (Н-бар);450;5;1;0;0;;#0;8;NAN
+Bit field;lmp_sauautopilot;Кнопка – лампа Автом;450;6;1;0;0;;#0;8;NAN
+Bit field;lmp_sduchannel;Кнопки сброс отказа канала СДУ : 1ch-1, 2ch-2, 3ch-4 ,4ch-8;451;0;4;0;0;;#0;8;NAN
+Bit field;lmp_tblfire_lh;Лампа ПОЖАР ЛЕВ;454;0;1;0;0;;#0;8;NAN
+Bit field;lmp_tblfire_rh;Лампа ПОЖАР ПРАВ;454;1;1;0;0;;#0;8;NAN
+Bit field;lmp_rs2ch;Индикатор Каналы РС-2 (КВ)  : 1-20;455;0;5;0;0;;#0;8;NAN
+Bit field;lmp_rs1ch;Индикатор Каналы РС-1 (УКВ) : 1-20;455;5;5;0;0;;#0;8;NAN
+Bit field;lmp_rs2_tuning;Лампа Настройка РС-2 (КВ);456;2;1;0;0;;#0;8;NAN
+Bit field;lmp_aimwave;Индикатор Волна : 1-40;457;0;6;0;0;;#0;8;NAN
+Bit field;lmp_aimcode;Индикатор Шифр : 1-20;457;6;5;0;0;;#0;8;NAN
+Bit field;lmp_aimcarry;Индикатор Разнос : 1-8;458;3;4;0;0;;#0;8;NAN
+Bit field;lmp_aim_change_end;Лампа ПЕРЕХ. ОКОНЧ.;458;7;1;0;0;;#0;8;NAN
+Bit field;lmp_aim_test;Лампа ТЕСТ(КОНТР);459;0;1;0;0;;#0;8;NAN
+Bit field;lmp_aimauto;Лампа АВТ.;459;1;1;0;0;;#0;8;NAN
+Bit field;lmp_aim_spk;Лампа РЕЖИМ СПК;459;2;1;0;0;;#0;8;NAN
+Bit field;lmp_aim_alm;Лампа РЕЖИМ АЛМ;459;3;1;0;0;;#0;8;NAN
+Bit field;lmp_str_control;Лампа КОНТРОЛЬ;460;0;1;0;0;;#0;8;NAN
+Bit field;lmp_str_pump;Лампа НАСОСЫ;460;1;1;0;0;;#0;8;NAN
+Bit field;lmp_density_value;Индикатор плотности ( г/см3 );460;2;10;0;0;;#0;8;NAN
+Bit field;lmp_parachute;Лампа Парашют выпущен;461;4;1;0;0;;#0;8;NAN
+Bit field;lmp_control_gear;Лампа Контроль цепи шасси;461;5;1;0;0;;#0;8;NAN
+Bit field;lmp_seat_current;Лампа Кресло под током;461;6;1;0;0;;#0;8;NAN
+Bit field;blk_pi_nal;Бленкера Наличие: 10бит-7,9бит-5,8бит-3,7бит-9,6бит-1,5бит-2,4бит-10,3бит-4,2бит-6,1бит-8;462;0;10;0;0;;#0;8;NAN
+Bit field;blk_pi_ready;Бленкера Готовность: 10бит-7,9бит-5,8бит-3,7бит-9,6бит-1,5бит-2,4бит-10,3бит-4,2бит-6,1бит-8;463;2;10;0;0;;#0;8;NAN
+Bit field;blk_pi_mode;Бленкер Работа : 0-///, 1-б, 2-УРС, 3-НРС, 4-УРД, 5-УРБ, 6-КМГ;464;4;3;0;0;;#0;8;NAN
+Bit field;blk_pi_reserve1;Бленкер Резерв1: 0-///, 1-б, 2-УРС, 3-НРС, 4-УРД, 5-УРБ, 6-КМГ;464;7;3;0;0;;#0;8;NAN
+Bit field;blk_pi_reserve2;Бленкер Резерв2: 0-///, 1-б, 2-УРС, 3-НРС, 4-УРД, 5-УРБ, 6-КМГ;465;2;3;0;0;;#0;8;NAN
+Bit field;blk_pi_bloks_empty;Бленкер Блоки пусты;465;5;1;0;0;;#0;8;NAN
+Bit field;blk_pi_expl;Бленкер Взрыв;465;6;1;0;0;;#0;8;NAN
+Bit field;blk_pi_vpu;Бленкер Остаток ВПУ : 0-///, 1-10, 2-20, 3-30, 4-40, 5-НЗ, 6-1/4, 7-1/2, 8-3/4, 9-К;466;0;4;0;0;;#0;8;NAN
+Bit field;lmp_cso;Лампа ЦСО ( смотри табло );467;0;1;0;0;;#0;8;NAN
+Bit field;lmp_tbl_fire;Лампа ПОЖАР;467;1;1;0;0;;#0;8;NAN
+Bit field;lmp_tbl_sdu;Лампа СДУ;467;2;1;0;0;;#0;8;NAN
+Bit field;lmp_tbl_dir_manual;Лампа Управляй вручную;467;3;1;0;0;;#0;8;NAN
+Bit field;lmp_tbl_hydro;Лампа ГИДРО;467;4;1;0;0;;#0;8;NAN
+Bit field;lmp_alpha_ny;Лампа Критический угол атаки или перегрузка ( Левый щиток приборной доски );467;5;1;0;0;;#0;8;NAN
+Bit field;lmp_tblab_lh;Лампа ФОРСАЖ ЛЕВ;468;0;1;0;0;;#0;8;NAN
+Bit field;lmp_tblab_rh;Лампа ФОРСАЖ ПРАВ;468;1;1;0;0;;#0;8;NAN
+Bit field;lmp_kpparr;Лампа Арретир;468;2;1;0;0;;#0;8;NAN
+Bit field;lmp_tblstart_lh;Лампа ЗАПУСК ЛЕВ;468;3;1;0;0;;#0;8;NAN
+Bit field;lmp_tblstart_rh;Лампа ЗАПУСК ПРАВ;468;4;1;0;0;;#0;8;NAN
+Bit field;lmp_tbltrimst;Лампа ТРИММЕР СТАБИЛ;468;5;1;0;0;;#0;8;NAN
+Bit field;lmp_tbltrimel;Лампа ТРИММЕР ЭЛЕРОН;468;6;1;0;0;;#0;8;NAN
+Bit field;lmp_tbltrimrp;Лампа ТРИММЕР РН;468;7;1;0;0;;#0;8;NAN
+Bit field;lmp_gears;Лампа ШАССИ ВЫПУЩ;469;0;1;0;0;;#0;8;NAN
+Bit field;lmp_Hop;Лампа Опасная высота;469;1;1;0;0;;#0;8;NAN
+Bit field;lmp_arkbprs;Лампа БЛИЖН ВКЛ;469;2;1;0;0;;#0;8;NAN
+Bit field;lmp_marker;Лампа Маркер;469;3;1;0;0;;#0;8;NAN
+Bit field;lmp_ff1tank;Лампа Выработка бака № 1;470;0;1;0;0;;#0;8;NAN
+Bit field;lmp_ff3tank;Лампа Выработка бака № 3;470;1;1;0;0;;#0;8;NAN
+Bit field;lmp_ff4tank;Лампа Выработка бака № 4;470;2;1;0;0;;#0;8;NAN
+Bit field;lmp_str_remfuel1500;Лампа Остаток 1500;470;3;1;0;0;;#0;8;NAN
+Bit field;lmp_str_remfuel06;Лампа Остаток 0,6;470;4;1;0;0;;#0;8;NAN
+Bit field;lmp_ekrmem;Лампа "ПАМЯТЬ";470;5;1;0;0;;#0;8;NAN
+Bit field;lmp_ekrqueue;Лампа "ОЧЕРЕДЬ";470;6;1;0;0;;#0;8;NAN
+Bit field;lmp_ekrfail;Лампа "ОТКАЗ";470;7;1;0;0;;#0;8;NAN
+Bit field;lmp_landing;Лампа ПОСАДКА;471;0;1;0;0;;#0;8;NAN
+Bit field;lmp_canopy;Лампа ЗАПРИ ФОНАРЬ;471;1;1;0;0;;#0;8;NAN
+Bit field;lmp_u_turn;Лампа РАЗВОРОТ;471;2;1;0;0;;#0;8;NAN
+Bit field;lmp_radiate;Лампа ИЗЛУЧ;471;3;1;0;0;;#0;8;NAN
+Bit field;lmp_rls_lock;Лампа ЗАХВАТ РЛС;471;4;1;0;0;;#0;8;NAN
+Bit field;lmp_ols_lock;Лампа ЗАХВАТ ОЛС;471;5;1;0;0;;#0;8;NAN
+Bit field;lmp_chute_jet;Лампа ТП замок открыт;471;6;1;0;0;;#0;8;NAN
+Bit field;lmp_ld;Лампа ЗАМЕР ДАЛЬН;471;7;1;0;0;;#0;8;NAN
+Bit field;lmp_rushorz;Лампа Приведение к горизонту;472;0;1;0;0;;#0;8;NAN
+Bit field;lmp_vz_protect;Лампа ВЗАИМНАЯ ЗАЩИТА;472;1;1;0;0;;#0;8;NAN
+Bit field;lmp_interact;Лампа ВЗАИМОДЕЙСТВИЕ;472;2;1;0;0;;#0;8;NAN
+Bit field;lmp_eng_specmode;Лампа ОСОБЫЙ РЕЖ.ДВ.;472;3;1;0;0;;#0;8;NAN
+Bit field;lmp_dir_target;Лампы ЦЕЛИ : ЦЕЛЬ1-0x001, ... ,ЦЕЛЬ10-0x200;475;0;10;0;0;;#0;8;NAN
+Bit field;lmp_dir_enter;Лампа ВВОД;476;2;1;0;0;;#0;8;NAN
+Bit field;lmp_dir_reset;Лампа СБРОС;476;3;1;0;0;;#0;8;NAN
+Bit field;lmp_dir_fighter;Лампы ИСТРЕБИТЕЛИ : ИСТРЕБИТЕЛЬ1-0x1, ... ,ИСТРЕБИТЕЛЬ4-0x8;476;4;4;0;0;;#0;8;NAN
+Bit field;lmp_dir_group;Лампа ИСТРЕБИТЕЛИ ГР.;477;0;1;0;0;;#0;8;NAN
+Bit field;lmp_navppmaer;ИНДИКАТОР ППМ/АЭР : 1-9;478;0;4;0;0;;#0;8;NAN
+Bit field;lmp_navrm;ИНДИКАТОР Маяки : 1-9;478;4;4;0;0;;#0;8;NAN
+Bit field;lmp_navchk;ИНДИКАТОР N ЧК : 1-176;479;0;8;0;0;;#0;8;NAN
+Bit field;lmp_nav_ppm;Лампа ППМ;480;0;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_aer;Лампа АЭР;480;1;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_dir;Лампа УПРАВЛ;480;2;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_route;Лампа МАРШР;480;3;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_ud30;Лампа УДх30;480;4;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_rm;Лампа РМ;480;5;1;0;0;;#0;8;NAN
+Bit field;lmp_navreturn;Лампа Возврат;480;6;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_chk;Лампа ЧК;480;7;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_comb;Лампа КОМБИН;481;0;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_putev;Лампа ПУТЕВ;481;1;1;0;0;;#0;8;NAN
+Bit field;lmp_navkorr;Лампа КОРР;481;2;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_zone;Лампа ЗОНА;481;3;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_pz_lh;Лампа ПЗ ЛЕВ;481;4;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_pz_rh;Лампа ПЗ ПРАВ;481;5;1;0;0;;#0;8;NAN
+Bit field;lmp_navcourse180;Лампа Курс+180;481;6;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_nt_manual;Лампа НТ РУЧН;481;7;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_rm_manual;Лампа РМ РУЧН;482;0;1;0;0;;#0;8;NAN
+Bit field;lmp_prep_acc;Лампа ПОДГ УСК;483;0;1;0;0;;#0;8;NAN
+Bit field;lmp_prep_norm;Лампа ПОДГ НОРМ;483;1;1;0;0;;#0;8;NAN
+Bit field;lmp_ikv_repeat;Лампа ИКВ ПОВТ.;483;2;1;0;0;;#0;8;NAN
+Bit field;lmp_navikv1;Лампа ИКВ ОСН;483;3;1;0;0;;#0;8;NAN
+Bit field;lmp_navikv2;Лампа ИКВ ДУБЛ;483;4;1;0;0;;#0;8;NAN
+Bit field;lmp_ark;Лампа АРК;483;5;1;0;0;;#0;8;NAN
+Bit field;lmp_psizadmanual;Лампа ЗК РУЧН;483;6;1;0;0;;#0;8;NAN
+Bit field;lmp_mk;Лампа МК;483;7;1;0;0;;#0;8;NAN
+Bit field;lmp_pnk_power;Лампа ПИТ. ПНК;484;0;1;0;0;;#0;8;NAN
+Bit field;lmp_magneto;Индикатор магнето;484;1;10;0;0;;#0;8;NAN
+Bit field;lmp_pressearth;Индикатор ДАВЛЕНИЕ;485;3;10;0;0;;#0;8;NAN
+Bit field;lmp_high_sap;Лампа ВЫСОКОЕ САП;487;0;1;0;0;;#0;8;NAN
+Bit field;lmp_obluch;Лампа ОБЛУЧ;487;1;1;0;0;;#0;8;NAN
+Bit field;lmp_dojet;Лампы ОТСТРЕЛ ДО : 0x01 - 0x80;488;0;9;0;0;;#0;8;NAN
+Bit field;lmp_ltcjet;Лампы ОТСТРЕЛ ЛТЦ : 0x01 - 0x80;489;1;9;0;0;;#0;8;NAN
+Bit field;lmp_srzokd;Лампа КД;490;2;1;0;0;;#0;8;NAN
+Bit field;lmp_srzokp;Лампа КП;490;3;1;0;0;;#0;8;NAN
+Bit field;lmp_so_reply;Лампа Ответ СО;490;4;1;0;0;;#0;8;NAN
+Bit field;lmp_srzo_high;Лампа ВЫСОКОЕ;490;5;1;0;0;;#0;8;NAN
+Bit field;lmp_sdu_n;Лампа Н;490;6;1;0;0;;#0;8;NAN
+Bit field;lmp_sdu_f;Лампа Ф;490;7;1;0;0;;#0;8;NAN
+Bit field;rk_priv_gam;РК Вкл. питания приводов канала крена;492;0;1;0;0;;#0;8;NAN
+Bit field;rk_priv_tet;РК Вкл. питания приводов канала тангажа;492;1;1;0;0;;#0;8;NAN
+Bit field;rk_priv_yaw;РК Вкл. питания приводов канала направления;492;2;1;0;0;;#0;8;NAN
+Bit field;rk_gnd_power;РК АЭР питание вкл.;492;3;1;0;0;;#0;8;NAN
+Bit field;rk_startup_vc;РК признак приведения виртуальной кабины в исходное состояние;492;4;1;0;0;;#0;8;NAN
+Bit field;rk_hl_pults_on;РК Подсветка пультов вкл.;492;5;1;0;0;;#0;8;NAN
+Bit field;rk_hl_pribors_on;РК Подсветка приборов вкл.;492;6;1;0;0;;#0;8;NAN
+Bit field;rk_volt_dc;РК Вольтметр= : 0-0B=, 1-18B=, 2-22B=, 4-28B=;492;7;3;0;0;;#0;8;NAN
+Bit field;rk_volt_ac;РК Вольтметр~ : 0-0B=, 1-115B;493;2;1;0;0;;#0;8;NAN
+Bit field;rk_ka_sha;РК КШ : 0-Стоп, 1-КШ+, 2-КШ-;493;3;2;0;0;;#0;8;NAN
+Bit field;rk_pu_naved_ind_off;РК Откл индикации пульта Г6-16;493;5;1;0;0;;#0;8;NAN
+Bit field;rk_pu187_1_ind_off;РК Откл индикации пульта ПУ-187-1;493;6;1;0;0;;#0;8;NAN
+Bit field;rk_pu187_2_ind_off;РК Откл индикации пульта ПУ-187-2;493;7;1;0;0;;#0;8;NAN
+Bit field;rk_b7_1_ind_on;РК Вкл индикации пульта Б7-1;494;0;1;0;0;;#0;8;NAN
+Bit field;rk_b7_2_ind_on;РК Вкл индикации пульта Б7-2;494;1;1;0;0;;#0;8;NAN
+Float;Oxy;Указатель ЗАПАС ( кГ/см2 ) [0 - 1];496;0;0;0;0;;#,##0.00;8;NAN
+Float;Hkab;Указатель Hкаб ( км ) [0 - 13];500;0;0;0;0;;#,##0.00;8;NAN
+Float;dP;Указатель dP ( кГ/см2 ) [0 - 0.4];504;0;0;0;0;;#,##0.00;8;NAN
+Float;LeadingEdge;Указатель НОСКИ КРЫЛА : 0.0-убраны, 23.0-выпущены;508;0;0;0;0;;#,##0.00;8;NAN
+Float;Alpha;Указатель Угол атаки ( град )[-10 - +40];512;0;0;0;0;;#,##0.00;8;NAN
+Float;AlphaLim;Указатель Угол атаки предельный ( град ) [-10 - +40];516;0;0;0;0;;#,##0.00;8;NAN
+Float;Ny;Указатель Перегрузка ( ед ) [-4 - +10.5];520;0;0;0;0;;#,##0.00;8;NAN
+Float;NyLim;Указатель Перегрузка Предельная ( ед ) [-4 - +10.5];524;0;0;0;0;;#,##0.00;8;NAN
+Float;NyMin;Указатель Перегрузка мин ( ед ) [-4 - +10.5];528;0;0;0;0;;#,##0.00;8;NAN
+Float;NyMax;Указатель Перегрузка макс( ед ) [-4 - +10.5];532;0;0;0;0;;#,##0.00;8;NAN
+Float;Hrv;Указатель Радиовысота ( м ) [0 - 1500];536;0;0;0;0;;#,##0.00;8;NAN
+Float;HrvOP;Указатель высота опасная( м ) [0 - 1500];540;0;0;0;0;;#,##0.00;8;NAN
+Float;Vpr;Указатель Приборная скорость  ( км/ч ) [0 - 1600];544;0;0;0;0;;#,##0.00;8;NAN
+Float;Mach;Указатель Число М ( ед ) [0.5 - 3];548;0;0;0;0;;#,##0.00;8;NAN
+Float;Hbar;Указатель Высота барометрическая  ( м ) [0 - 20000];552;0;0;0;0;;#,##0.00;8;NAN
+Float;Pz;Давление у земли (мм.рт.ст) [670 - 790];556;0;0;0;0;;#,##0.00;8;NAN
+Float;HbarZ;Указатель Высота Заданная ( м ) [0 - 20000];560;0;0;0;0;;#,##0.00;8;NAN
+Unsigned short integer;time_tek;Стрелки Время текущее часы, минуты, секунды : 0 - 60*60*12 секунды;564;0;0;0;0;;#0;8;NAN
+Unsigned short integer;time_sec;Стрелки Секундомер минуты, секунды : 0 - 60*60 секунды;566;0;0;0;0;;#0;8;NAN
+Unsigned short integer;time;Стрелки Время полета часы, минуты : 0 - 60*60*12 секунды;568;0;0;0;0;;#0;8;NAN
+Float;Gam;Указатель Крен : ( град ) [-180 - +180];570;0;0;0;0;;#,##0.00;8;NAN
+Float;Tet;Указатель Тангаж : ( град ) [-90 - +90];574;0;0;0;0;;#,##0.00;8;NAN
+Float;Betta;Указатель Шарик(скольжение Nz) : [-0.2 - +0.2];578;0;0;0;0;;#,##0.00;8;NAN
+Float;CourseHorz;Указатель отклонения от заданного курса по горизонтали : -1 - указатель слева, 0 - центр, +1 - указатель справа;582;0;0;0;0;;#,##0.00;8;NAN
+Float;CourseVert;Указатель отклонения от заданного курса по вертикали : -1 - указатель внизу, 0 - центр, +1 - указатель вверху;586;0;0;0;0;;#,##0.00;8;NAN
+Float;DirGam;Указатель Вертикальная директорная стрелка  : -1 - указатель слева, 0 - центр, +1 - указатель справа;590;0;0;0;0;;#,##0.00;8;NAN
+Float;DirTet;Указатель Горизонтальная директорная стрелка  : -1 - указатель внизу, 0 - центр, +1 - указатель вверху;594;0;0;0;0;;#,##0.00;8;NAN
+Float;Course;Шкала текущего курса : ( град ) [0 - 360];598;0;0;0;0;;#,##0.00;8;NAN
+Float;ZPU;Указатель и счетчик заданного путевого угла  : ( град ) [0 - 360];602;0;0;0;0;;#,##0.00;8;NAN
+Float;Dist;Счетчик Дальность : ( км ) [0 - 999];606;0;0;0;0;;#,##0.00;8;NAN
+Float;Snos;Указатель Угол сноса : ( град ) [-30 - +30];610;0;0;0;0;;#,##0.00;8;NAN
+Float;KUR;Указатель КУР-АРК  : ( град ) [0 - 360] (Курсовой угол радиостанции измеряется по положению острого конца стрелки);614;0;0;0;0;;#,##0.00;8;NAN
+Float;GS;Указатель отклонения от равносигнальной зоны глиссадного радиомаяка : -1.0 - низ, 1.0 - верх;618;0;0;0;0;;#,##0.00;8;NAN
+Float;LOC;Указатель отклонения от равносигнальной зоны курсового радиомаяка : -1.0 - влево, 1.0 - вправо;622;0;0;0;0;;#,##0.00;8;NAN
+Float;ZK;Указатель заданного курса : ( град ) [0 - 360];626;0;0;0;0;;#,##0.00;8;NAN
+Float;Vy;Указатель Вариометр :  0..200 [ м/с ] - подъем, 0..-200 [ м/с ]  - спуск;630;0;0;0;0;;#,##0.00;8;NAN
+Float;Wy;Указатель Угловая скорость :  -4..+4 [ рад/c ];634;0;0;0;0;;#,##0.00;8;NAN
+Float;Nz;Указатель Скольжение/Nz ( ед ) [-0.2 + 0.2];638;0;0;0;0;;#,##0.00;8;NAN
+Float;Klinlh;Положение левого клина ( % ) [0 - 100];642;0;0;0;0;;#,##0.00;8;NAN
+Float;Klinrh;Положение правого клина ( % ) [0 - 100];646;0;0;0;0;;#,##0.00;8;NAN
+Float;KlinlhR;Ручное Положение левого клина ( % ) [0 - 100];650;0;0;0;0;;#,##0.00;8;NAN
+Float;KlinrhR;Ручное Положение правого клина ( % ) [0 - 100];654;0;0;0;0;;#,##0.00;8;NAN
+Float;Nlh;Указатель Обороты левого двигателя ( % ) [0 - 110];658;0;0;0;0;;#,##0.00;8;NAN
+Float;Nrh;Указатель Обороты правого двигателя ( % ) [0 - 110];662;0;0;0;0;;#,##0.00;8;NAN
+Float;T4lh;Указатель температуры газов ИТГ-1 левого двигателя : ( °C ) [0 - 1200];666;0;0;0;0;;#,##0.00;8;NAN
+Float;T4rh;Указатель температуры газов ИТГ-1 правого двигателя : ( °C ) [0 - 1200];670;0;0;0;0;;#,##0.00;8;NAN
+Float;pressbrakelh;Указатель Давление в тормозной пневмо-магистрали левого колеса ( кГ/см2 ) [0 - 300];674;0;0;0;0;;#,##0.00;8;NAN
+Float;pressbrakerh;Указатель Давление в тормозной пневмо-магистрали правого колеса ( кГ/см2 )  [0 - 300];678;0;0;0;0;;#,##0.00;8;NAN
+Float;PHydro1;Указатель отображающий состояние 1-ой гидросистемы ( кГ/см2 ) [0 - 300];682;0;0;0;0;;#,##0.00;8;NAN
+Float;PHydro2;Указатель отображающий состояние 2-ой гидросистемы ( кГ/см2 ) [0 - 300];686;0;0;0;0;;#,##0.00;8;NAN
+Float;PHydroAkk;Указатель отображающий состояние гидроаккумулятора ( кГ/см2 ) [0 - 300];690;0;0;0;0;;#,##0.00;8;NAN
+Float;fuel;Указатель Запас топлива от топливомерной системы ( кг ) [0 - 5000];694;0;0;0;0;;#,##0.00;8;NAN
+Float;flow;Указатель Запас топлива от расходомерной системы ( кг ) [0 - 12000];698;0;0;0;0;;#,##0.00;8;NAN
+Bit field;lmp_ip_flap_lh;Лампа Выпущеного положения закрылка левого;702;0;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_airbrake;Лампа Выпущеного положения тормозного щитка;702;1;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_half_gear;Лампа Промежуточного положения шасси;702;2;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_flap_rh;Лампа Выпущеного положения закрылка правого;702;3;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_gear;Лампа Выпущеного положения передней стойки шасси;702;4;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_le_flap_lh;Лампа Выпущеного положения предкрылка левого;702;5;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_le_flap_rh;Лампа Выпущеного положения предкрылка правого;702;6;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_gear_lh;Лампа Выпущеного положения левой стойки шасси;702;7;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_gear_rh;Лампа Выпущеного положения правой стойки шасси;703;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spoppower;Лампы шкалы мощности : 0-откл, 1-1ая лампа, ..., 15-15ая;704;0;4;0;0;;#0;8;NAN
+Bit field;lmp_spolockon;Лампы Захват : 1-1ая лампа, 2-2ая лампа, 4-3я лампа, 8-4ая лампа;704;4;4;0;0;;#0;8;NAN
+Bit field;lmp_spo10masterlh;Лампа 10° левого сектора шкалы пеленга;705;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spo30masterlh;Лампа 30° левого сектора шкалы пеленга;705;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spo50masterlh;Лампа 50° левого сектора шкалы пеленга;705;2;1;0;0;;#0;8;NAN
+Bit field;lmp_spo90masterlh;Лампа 90° левого сектора шкалы пеленга;705;3;1;0;0;;#0;8;NAN
+Bit field;lmp_spo10masterrh;Лампа 10° правого сектора шкалы пеленга;705;4;1;0;0;;#0;8;NAN
+Bit field;lmp_spo30masterrh;Лампа 30° правого сектора шкалы пеленга;705;5;1;0;0;;#0;8;NAN
+Bit field;lmp_spo50masterrh;Лампа 50° правого сектора шкалы пеленга;705;6;1;0;0;;#0;8;NAN
+Bit field;lmp_spo90masterrh;Лампа 90° правого сектора шкалы пеленга;705;7;1;0;0;;#0;8;NAN
+Bit field;lmp_spo10lh;Лампа соответствующая 10° левого сектора шкалы пеленга;706;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spo30lh;Лампа соответствующая 30° левого сектора шкалы пеленга;706;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spo50lh;Лампа соответствующая 50° левого сектора шкалы пеленга;706;2;1;0;0;;#0;8;NAN
+Bit field;lmp_spo90lh;Лампа соответствующая 90° левого сектора шкалы пеленга;706;3;1;0;0;;#0;8;NAN
+Bit field;lmp_spo10rh;Лампа соответствующая 10° правого сектора шкалы пеленга;706;4;1;0;0;;#0;8;NAN
+Bit field;lmp_spo30rh;Лампа соответствующая 30° правого сектора шкалы пеленга;706;5;1;0;0;;#0;8;NAN
+Bit field;lmp_spo50rh;Лампа соответствующая 50° правого сектора шкалы пеленга;706;6;1;0;0;;#0;8;NAN
+Bit field;lmp_spo90rh;Лампа соответствующая 90° правого сектора шкалы пеленга;706;7;1;0;0;;#0;8;NAN
+Bit field;lmp_spook;Лампа исправности;707;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spotop;Лампа 'В';707;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spobottom;Лампа 'Н';707;2;1;0;0;;#0;8;NAN
+Bit field;lmp_sporearmasterlh;Лампа заднего левого сектора шкалы главного пеленга;707;3;1;0;0;;#0;8;NAN
+Bit field;lmp_sporearmasterrh;Лампа заднего правого сектора шкалы главного пеленга;707;4;1;0;0;;#0;8;NAN
+Bit field;lmp_sporearlh;Лампа заднего левого сектора шкалы пеленга;707;5;1;0;0;;#0;8;NAN
+Bit field;lmp_sporearrh;Лампа заднего правого сектора шкалы пеленга;707;6;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterp;Лампа 'П';707;7;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterz;Лампа 'З';708;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterx;Лампа 'Х';708;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterh;Лампа 'Н';708;2;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterf;Лампа 'F';708;3;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterc;Лампа 'C';708;4;1;0;0;;#0;8;NAN
+Bit field;lmp_spop;Лампа соответствующая 'П';708;5;1;0;0;;#0;8;NAN
+Bit field;lmp_spoz;Лампа соответствующая 'З';708;6;1;0;0;;#0;8;NAN
+Bit field;lmp_spox;Лампа соответствующая 'Х';708;7;1;0;0;;#0;8;NAN
+Bit field;lmp_spoh;Лампа соответствующая 'Н';709;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spof;Лампа соответствующая 'F';709;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spoc;Лампа соответствующая 'C';709;2;1;0;0;;#0;8;NAN
+Bit field;lmp_sposoundoff;Лампа Звук откл;709;3;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterpos;Лампа Позиция главной РЛС;709;4;1;0;0;;#0;8;NAN
+Bit field;blk_alpha;Бленкер угол alpha : 1 - виден, 0 - скрыт;710;0;1;0;0;;#0;8;NAN
+Bit field;blk_ny;Бленкер ny : 1 - виден, 0 - скрыт;710;1;1;0;0;;#0;8;NAN
+Bit field;blk_rv;Бленкер РВ: 1 - виден, 0 - скрыт;710;2;1;0;0;;#0;8;NAN
+Bit field;blk_kppgam;Бленкер крена : 1 - виден, 0 - скрыт;710;3;1;0;0;;#0;8;NAN
+Bit field;blk_kpptet;Бленкер тангажа : 1 - виден, 0 - скрыт;710;4;1;0;0;;#0;8;NAN
+Bit field;blk_pnploc;Бленкер курса : 0 - виден, 1 - скрыт;710;5;1;0;0;;#0;8;NAN
+Bit field;blk_pnpgs;Бленкер глиссады : 0 - виден, 1 - скрыт;710;6;1;0;0;;#0;8;NAN
+Bit field;blk_pnpzpu;Бленкер нерабочего состояния счетчика заданного путевого угла : 0 - виден, 1 - скрыт (шторка закрыта);710;7;1;0;0;;#0;8;NAN
+Bit field;blk_pnpd;Бленкер нерабочего состояния счетчика дальности : 0 - виден, 1 - скрыт (шторка закрыта);711;0;1;0;0;;#0;8;NAN
+Bit field;blk_pnpcourse;Бленкер отказа датчика и указателя текущего курса : 0 - виден, 1 - скрыт;711;1;1;0;0;;#0;8;NAN
+Bit field;blk_time;Бленкер на часах : 0 - закрыт, 1-левая половина откр, 2 - правая половина откр, 3-полностью открыт;711;2;2;0;0;;#0;8;NAN
+Float;arr_volt_dc;Стрелка прибора В-1 вольтметр = тока : 0 - 30 Вольт;712;0;0;0;0;;#,##0.00;8;NAN
+Float;arr_volt_ac;Стрелка прибора ВФ-04-150 вольтметр ~ тока : 0 - 150 Вольт;716;0;0;0;0;;#,##0.00;8;NAN
+Float;arr_stab_lh;Стрелка ПОЛОЖЕНИЕ СТАБ. ЛЕВ градусы: -15. - +20.0;720;0;0;0;0;;#,##0.00;8;NAN
+Float;arr_stab_rh;Стрелка ПОЛОЖЕНИЕ СТАБ. ПРАВ градусы: -15. - +20.0;724;0;0;0;0;;#,##0.00;8;NAN
+Bit field;ekran_code;Код сообщения системы ЭКРАН;728;0;8;0;0;;#0;8;NAN
+Float;arr_ksh;Подвижная шкала КШ [0.5-3];729;0;0;0;0;;#,##0.0;8;NAN
+Float;CourseMagn;Шкала курса КИ-13[0-360];733;0;0;0;0;;#0;8;NAN
+Unsigned short integer;FrameCountSUZDir;FrameCountSUZDir;753;0;0;0;0;;#0;8;NAN
+Bit field;RK_Trim_Tng;Разовые команы триммера тангаж 0 - нейтраль, 1 - вниз, 2  - вверх;755;0;2;0;0;;#0;8;NAN
+Bit field;RK_Trim_Krn;Разовые команы триммера крена 0 - нейтраль, 1 - влево, 2  вправо;755;2;2;0;0;;#0;8;NAN
+Bit field;RK_Trim_Napr;Разовые команы триммера педалей 0 - нейтраль, 1 - влево, 2 - вправо;755;4;2;0;0;;#0;8;NAN
+Bit field;RK_SAU;Разовая команда САУ включена;755;6;1;0;0;;#0;8;NAN
+Bit field;RK_GearOn;Шасси выпущены;755;7;1;0;0;;#0;8;NAN
+Bit field;RK_RUS_AUTO;РК Юстировка РУС;756;0;1;0;0;;#0;8;NAN
+Bit field;RK_Stop;Остановить приводы;756;1;1;0;0;;#0;8;NAN
+Bit field;RK_Null;Установить приводы в 0 - вольт;756;2;1;0;0;;#0;8;NAN
+Bit field;RK_RUS_MIN;Установить привода в минимум;756;3;1;0;0;;#0;8;NAN
+Bit field;RK_RUS_MAX;Установить привода в максимум;756;4;1;0;0;;#0;8;NAN
+Bit field;RK_TrimTngFail;Отказ тримера тангажа (0 - нет, 1 - пассивный, 2 - вверх, 3 - вниз);756;5;2;0;0;;#0;8;NAN
+Bit field;RK_TrimKrnFail;Отказ тримера крена (0 - нет, 1 - пассивный, 2 - влево, 3 - вправо);756;7;2;0;0;;#0;8;NAN
+Bit field;RK_TrimRnFail;Отказ тримера напр (0 - нет, 1 - пассивный, 2 - влево, 3 - вправо);757;1;2;0;0;;#0;8;NAN
+Bit field;RK_TakeOnTakeOff;Взлетно-посадочный режим;757;3;1;0;0;;#0;8;NAN
+Float;SAU_X_MET_0;Положение триммерa тангажa из САУ в миллиметрах хода РУС;759;0;0;0;0;;#,##0.00;8;NAN
+Float;SAU_X_MET_1;Положение триммерa кренa из САУ в миллиметрах хода РУС;763;0;0;0;0;;#,##0.00;8;NAN
+Float;SAU_X_MET_2;Положение триммерa педалей из САУ в миллиметрах хода РУС;767;0;0;0;0;;#,##0.00;8;NAN
+Float;Alfa;Угол атаки;771;0;0;0;0;;#,##0.00;8;NAN
+Float;X_SOS;В миллиметрах хода РУС;775;0;0;0;0;;#,##0.00;8;NAN
+Bit field;lmp_saulanding_kab2;Лампа – лампа САУ Посадка;846;0;1;0;0;;#0;8;NAN
+Bit field;lmp_sauhrv_kab2;Лампа – лампа САУ Нрв;846;1;1;0;0;;#0;8;NAN
+Bit field;lmp_sauaiming_kab2;Лампа – лампа САУ Наведение;846;2;1;0;0;;#0;8;NAN
+Bit field;lmp_saunav_kab2;Лампа – лампа САУ Навигация;846;3;1;0;0;;#0;8;NAN
+Bit field;lmp_saustabh_kab2;Лампа – лампа САУ Стабилизация высоты (Н-бар);846;4;1;0;0;;#0;8;NAN
+Bit field;lmp_sauautopilot_kab2;Лампа – лампа САУ Автом;846;5;1;0;0;;#0;8;NAN
+Bit field;lmp_rsbnauto_kab2;Лампа АВТ УПР РСБН;846;6;1;0;0;;#0;8;NAN
+Bit field;lmp_rsbnnav_kab2;Лампа – лампа РСБН НАВИГ;846;7;1;0;0;;#0;8;NAN
+Bit field;lmp_srbnlanding_kab2;Лампа – РСБН Посадка;847;0;1;0;0;;#0;8;NAN
+Bit field;lmp_srbnizmer_kab2;Лампа – РСБН ИЗМЕР;847;1;1;0;0;;#0;8;NAN
+Bit field;lmp_srbnretr_kab2;Лампа – РСБН РЕТР;847;2;1;0;0;;#0;8;NAN
+Bit field;lmp_srbnizmerretr_kab2;Лампа – лампа РСБН ИЗМ-РЕТР;847;3;1;0;0;;#0;8;NAN
+Bit field;lmp_srbnmeet_kab2;Лампа – лампа РСБН ВСТРЕЧА;847;4;1;0;0;;#0;8;NAN
+Bit field;lmp_sauvert_kab2;Лампа САУ Верт;847;5;1;0;0;;#0;8;NAN
+Bit field;lmp_sduchannel_kab2;Кнопки сброс отказа канала СДУ : 1ch-1, 2ch-2, 3ch-4 ,4ch-8;848;0;4;0;0;;#0;8;NAN
+Bit field;lmp_tblfire_lh_kab2;Лампа ПОЖАР ЛЕВ;849;0;1;0;0;;#0;8;NAN
+Bit field;lmp_tblfire_rh_kab2;Лампа ПОЖАР ПРАВ;849;1;1;0;0;;#0;8;NAN
+Bit field;lmp_rs2ch_kab2;Индикатор Каналы РС-2 (КВ)  : 1-20;850;0;5;0;0;;#0;8;NAN
+Bit field;lmp_r862ch_kab2;Индикатор Каналы РС-1 (УКВ) : 1-20;850;5;5;0;0;;#0;8;NAN
+Bit field;lmp_rs2_tuning_kab2;Лампа Настройка РС-2 (КВ);851;2;1;0;0;;#0;8;NAN
+Bit field;lmp_parachute_kab2;Лампа Парашют выпущен;851;3;1;0;0;;#0;8;NAN
+Bit field;lmp_seat_current_kab2;Лампа Кресло под током;851;4;1;0;0;;#0;8;NAN
+Bit field;lmp_alpha_ny_kab2;Лампа Критический угол атаки или перегрузка ( Левый щиток приборной доски );852;0;1;0;0;;#0;8;NAN
+Bit field;lmp_tbl_sdu_kab2;Лампа СДУ;852;1;1;0;0;;#0;8;NAN
+Bit field;lmp_tbl_dir_manual_kab2;Лампа Управляй вручную;852;2;1;0;0;;#0;8;NAN
+Bit field;lmp_main_on_kab2;Лампа ГЛАВНЫЙ ВКЛЮЧ;852;3;1;0;0;;#0;8;NAN
+Bit field;lmp_explosion_kab2;Лампа ВЗРЫВ;852;4;1;0;0;;#0;8;NAN
+Bit field;lmp_tbl_fire_kab2;Лампа ПОЖАР;852;5;1;0;0;;#0;8;NAN
+Bit field;lmp_tbl_hydro_kab2;Лампа ГИДРО;852;6;1;0;0;;#0;8;NAN
+Bit field;lmp_hard_link_kab2;Лампа ЖЕСТКАЯ СВЯЗЬ;852;7;1;0;0;;#0;8;NAN
+Bit field;lmp_ksh_manual_kab2;Лампа КШ РУЧ;853;0;1;0;0;;#0;8;NAN
+Bit field;lmp_battle_button_kab2;Лампа БОЕВАЯ КНОПКА;853;1;1;0;0;;#0;8;NAN
+Bit field;lmp_u_turn_kab2;Лампа РАЗВОРОТ;853;2;1;0;0;;#0;8;NAN
+Bit field;blk_pi_nal_kab2;Бленкера Наличие: 10бит-7,9бит-5,8бит-3,7бит-9,6бит-1,5бит-2,4бит-10,3бит-4,2бит-6,1бит-8;854;0;10;0;0;;#0;8;NAN
+Bit field;blk_pi_ready_kab2;Бленкера Готовность: 10бит-7,9бит-5,8бит-3,7бит-9,6бит-1,5бит-2,4бит-10,3бит-4,2бит-6,1бит-8;855;2;10;0;0;;#0;8;NAN
+Bit field;blk_pi_mode_kab2;Бленкер Работа : 0-///, 1-Б, 2-УРС, 3-НРС, 4-УРД, 5-УРБ, 6-КМГ;856;4;3;0;0;;#0;8;NAN
+Bit field;blk_pi_reserve1_kab2;Бленкер Резерв1: 0-///, 1-Б, 2-УРС, 3-НРС, 4-УРД, 5-УРБ, 6-КМГ;856;7;3;0;0;;#0;8;NAN
+Bit field;blk_pi_reserve2_kab2;Бленкер Резерв2: 0-///, 1-Б, 2-УРС, 3-НРС, 4-УРД, 5-УРБ, 6-КМГ;857;2;3;0;0;;#0;8;NAN
+Bit field;blk_pi_vpu_kab2;Бленкер Остаток ВПУ : 0-///, 1-10, 2-20, 3-30, 4-40, 5-НЗ, 6-1/4, 7-1/2, 8-3/4, 9-К;858;0;4;0;0;;#0;8;NAN
+Bit field;lmp_landing_kab2;Лампа ПОСАДКА;859;0;1;0;0;;#0;8;NAN
+Bit field;lmp_canopy_kab2;Лампа ЗАПРИ ФОНАРЬ;859;1;1;0;0;;#0;8;NAN
+Bit field;lmp_block_seat_kab2;Лампа БЛОКИР КРЕСЛА;859;2;1;0;0;;#0;8;NAN
+Bit field;lmp_cso;Лампа ЦСО ( смотри табло );859;3;1;0;0;;#0;8;NAN
+Bit field;lmp_kpparr_kab2;Лампа Арретир;860;0;1;0;0;;#0;8;NAN
+Bit field;lmp_tbltrimrp_kab2;Лампа ТРИММЕР РН;860;1;1;0;0;;#0;8;NAN
+Bit field;lmp_tbltrimst_kab2;Лампа ТРИММЕР СТАБИЛ;860;2;1;0;0;;#0;8;NAN
+Bit field;lmp_tbltrimel_kab2;Лампа ТРИММЕР ЭЛЕРОН;860;3;1;0;0;;#0;8;NAN
+Bit field;lmp_Hop_kab2;Лампа Опасная высота;861;0;1;0;0;;#0;8;NAN
+Bit field;lmp_arkbprs_kab2;Лампа БЛИЖН ВКЛ;861;1;1;0;0;;#0;8;NAN
+Bit field;lmp_marker_kab2;Лампа Маркер;861;2;1;0;0;;#0;8;NAN
+Bit field;lmp_gears_kab2;Лампа ШАССИ ВЫПУЩ;861;3;1;0;0;;#0;8;NAN
+Bit field;lmp_tblab_lh_kab2;Лампа ФОРСАЖ ЛЕВ;862;0;1;0;0;;#0;8;NAN
+Bit field;lmp_tblab_rh_kab2;Лампа ФОРСАЖ ПРАВ;862;1;1;0;0;;#0;8;NAN
+Bit field;lmp_tblstart_lh_kab2;Лампа ЗАПУСК ЛЕВ;862;2;1;0;0;;#0;8;NAN
+Bit field;lmp_tblstart_rh_kab2;Лампа ЗАПУСК ПРАВ;862;3;1;0;0;;#0;8;NAN
+Bit field;lmp_fuel_exhaust_kab2;Лампа СЛИВ ТОПЛИВА;862;4;1;0;0;;#0;8;NAN
+Bit field;lmp_ff1tank_kab2;Лампа Выработка бака № 1;862;5;1;0;0;;#0;8;NAN
+Bit field;lmp_ff3tank_kab2;Лампа Выработка бака № 3;862;6;1;0;0;;#0;8;NAN
+Bit field;lmp_ff4tank_kab2;Лампа Выработка бака № 4;862;7;1;0;0;;#0;8;NAN
+Bit field;lmp_str_remfuel1500_kab2;Лампа Остаток 1500;863;0;1;0;0;;#0;8;NAN
+Bit field;lmp_str_remfuel06_kab2;Лампа Остаток 0,6;863;1;1;0;0;;#0;8;NAN
+Bit field;lmp_chute_jet_kab2;Лампа ТП замок открыт;863;2;1;0;0;;#0;8;NAN
+Bit field;lmp_brake_kab2;Лампа ТОРМОЗ;863;3;1;0;0;;#0;8;NAN
+Bit field;lmp_radiate_kab2;Лампа ИЗЛУЧ;863;4;1;0;0;;#0;8;NAN
+Bit field;lmp_rls_lock_kab2;Лампа ЗАХВАТ РЛС;863;5;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_auto_kab2;Лампа НАВЕД. АВТ;863;6;1;0;0;;#0;8;NAN
+Bit field;lmp_ols_lock_kab2;Лампа ЗАХВАТ ОЛС;863;7;1;0;0;;#0;8;NAN
+Bit field;lmp_air_kab2;Лампа ВОЗДУХ;864;0;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_manual_kab2;Лампа НАВЕД. РУЧ;864;1;1;0;0;;#0;8;NAN
+Bit field;lmp_grip_rght_kab2;Лампа РУЧ. ПР;864;2;1;0;0;;#0;8;NAN
+Bit field;lmp_ground_kab2;Лампа ЗЕМЛЯ;864;3;1;0;0;;#0;8;NAN
+Bit field;lmp_ld_kab2;Лампа ЗАМЕР ДАЛЬН;864;4;1;0;0;;#0;8;NAN
+Bit field;lmp_drift_height_kab2;Лампа УВОД НА ВЫСОТУ;864;5;1;0;0;;#0;8;NAN
+Bit field;lmp_takeoff_landing_kab2;Лампа ВЗЛЁТ,ПОСАД;864;6;1;0;0;;#0;8;NAN
+Bit field;lmp_rushorz_kab2;Лампа Приведение к горизонту;864;7;1;0;0;;#0;8;NAN
+Bit field;lmp_nose_flaps_kab2;Лампа НОСКИ КРЫЛА;865;0;1;0;0;;#0;8;NAN
+Bit field;lmp_absorber_careen_kab2;Лампа ДЕМПФЕР КРЕНА;865;1;1;0;0;;#0;8;NAN
+Bit field;lmp_absorber_course_kab2;Лампа ДЕМПФЕР КУРСА;865;2;1;0;0;;#0;8;NAN
+Bit field;lmp_flaper_kab2;Лампа ФЛАПЕР;865;3;1;0;0;;#0;8;NAN
+Bit field;lmp_ekrmem_kab2;Лампа "ПАМЯТЬ";865;4;1;0;0;;#0;8;NAN
+Bit field;lmp_ekrqueue_kab2;Лампа "ОЧЕРЕДЬ";865;5;1;0;0;;#0;8;NAN
+Bit field;lmp_ekrfail_kab2;Лампа "ОТКАЗ";865;6;1;0;0;;#0;8;NAN
+Bit field;lmp_turn_on_pio_kab2;Кнопка ВКЛ ПИО;866;0;1;0;0;;#0;8;NAN
+Bit field;lmp_enter_fail_kab2;Кнопка ВВОД ОТКАЗ;866;1;1;0;0;;#0;8;NAN
+Unsigned short integer;lmp_ksh_scale_kab2;Указатель КШ;867;0;0;0;0;;#0;8;NAN
+Bit field;lmp_navppmaer_kab2;ИНДИКАТОР ППМ/АЭР : 1-9;869;0;4;0;0;;#0;8;NAN
+Bit field;lmp_navrm_kab2;ИНДИКАТОР Маяки : 1-9;869;4;4;0;0;;#0;8;NAN
+Bit field;lmp_navchk_kab2;ИНДИКАТОР N ЧК : 1-176;870;0;8;0;0;;#0;8;NAN
+Bit field;lmp_nav_ppm_kab2;Лампа ППМ;871;0;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_aer_kab2;Лампа АЭР;871;1;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_dir_kab2;Лампа УПРАВЛ;871;2;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_route_kab2;Лампа МАРШР;871;3;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_ud30_kab2;Лампа УДх30;871;4;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_rm_kab2;Лампа РМ;871;5;1;0;0;;#0;8;NAN
+Bit field;lmp_navreturn_kab2;Лампа Возврат;871;6;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_chk_kab2;Лампа ЧК;871;7;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_comb_kab2;Лампа КОМБИН;872;0;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_putev_kab2;Лампа ПУТЕВ;872;1;1;0;0;;#0;8;NAN
+Bit field;lmp_navkorr_kab2;Лампа КОРР;872;2;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_zone_kab2;Лампа ЗОНА;872;3;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_pz_lh_kab2;Лампа ПЗ ЛЕВ;872;4;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_pz_rh_kab2;Лампа ПЗ ПРАВ;872;5;1;0;0;;#0;8;NAN
+Bit field;lmp_navcourse180_kab2;Лампа Курс+180;872;6;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_nt_manual_kab2;Лампа НТ РУЧН;872;7;1;0;0;;#0;8;NAN
+Bit field;lmp_nav_rm_manual_kab2;Лампа РМ РУЧН;873;0;1;0;0;;#0;8;NAN
+Bit field;lmp_prep_acc_kab2;Лампа ПОДГ УСК;874;0;1;0;0;;#0;8;NAN
+Bit field;lmp_prep_norm_kab2;Лампа ПОДГ НОРМ;874;1;1;0;0;;#0;8;NAN
+Bit field;lmp_ikv_repeat_kab2;Лампа ИКВ ПОВТ.;874;2;1;0;0;;#0;8;NAN
+Bit field;lmp_navikv1_kab2;Лампа ИКВ ОСН;874;3;1;0;0;;#0;8;NAN
+Bit field;lmp_navikv2_kab2;Лампа ИКВ ДУБЛ;874;4;1;0;0;;#0;8;NAN
+Bit field;lmp_navkurrsbn_kab2;Лампа АРК;874;5;1;0;0;;#0;8;NAN
+Bit field;lmp_psizadmanual_kab2;Лампа ЗК РУЧН;874;6;1;0;0;;#0;8;NAN
+Bit field;lmp_mk_kab2;Лампа МК;874;7;1;0;0;;#0;8;NAN
+Bit field;lmp_magneto_kab2;Индикатор магнето;875;0;10;0;0;;#0;8;NAN
+Bit field;lmp_pressearth_kab2;Индикатор ДАВЛЕНИЕ;876;2;10;0;0;;#0;8;NAN
+Float;Oxy_kab2;Указатель ЗАПАС ( кГ/см2 ) [0 - 1];878;0;0;0;0;;#,##0.00;8;NAN
+Float;Hkab_kab2;Указатель Hкаб ( км ) [0 - 13];882;0;0;0;0;;#,##0.00;8;NAN
+Float;dP_kab2;Указатель dP ( кГ/см2 ) [0 - 0.4];886;0;0;0;0;;#,##0.00;8;NAN
+Float;LeadingEdge_kab2;Указатель НОСКИ КРЫЛА : 0.0-убраны, 23.0-выпущены;890;0;0;0;0;;#,##0.00;8;NAN
+Float;Alpha_kab2;Указатель Угол атаки ( град )[-10 - +40];894;0;0;0;0;;#,##0.00;8;NAN
+Float;AlphaLim_kab2;Указатель Угол атаки предельный ( град ) [-10 - +40];898;0;0;0;0;;#,##0.00;8;NAN
+Float;Ny_kab2;Указатель Перегрузка ( ед ) [-4 - +10.5];902;0;0;0;0;;#,##0.00;8;NAN
+Float;NyLim_kab2;Указатель Перегрузка Предельная ( ед ) [-4 - +10.5];906;0;0;0;0;;#,##0.00;8;NAN
+Float;NyMin_kab2;Указатель Перегрузка мин ( ед ) [-4 - +10.5];910;0;0;0;0;;#,##0.00;8;NAN
+Float;NyMax_kab2;Указатель Перегрузка макс( ед ) [-4 - +10.5];914;0;0;0;0;;#,##0.00;8;NAN
+Float;Hrv_kab2;Указатель Радиовысота ( м ) [0 - 1500];918;0;0;0;0;;#,##0.00;8;NAN
+Float;HrvOP_kab2;Указатель высота опасная( м ) [0 - 1500];922;0;0;0;0;;#,##0.00;8;NAN
+Float;Vpr_kab2;Указатель Приборная скорость  ( км/ч ) [0 - 1600];926;0;0;0;0;;#,##0.00;8;NAN
+Float;Mach_kab2;Указатель Число М ( ед )[0.5 - 3];930;0;0;0;0;;#,##0.00;8;NAN
+Float;Hbar_kab2;Указатель Высота барометрическая  ( м ) [0 - 20000];934;0;0;0;0;;#,##0.00;8;NAN
+Float;Pz_kab2;Давление у земли (мм.рт.ст) [670 - 790];938;0;0;0;0;;#,##0.00;8;NAN
+Float;HbarZ_kab2;Указатель Высота Заданная ( м ) [0 - 20000];942;0;0;0;0;;#,##0.00;8;NAN
+Unsigned short integer;time_tek_kab2;Стрелки Время текущее часы, минуты, секунды : 0 - 60*60*12 секунды;946;0;0;0;0;;#0;8;NAN
+Unsigned short integer;time_sec_kab2;Стрелки Секундомер минуты, секунды : 0 - 60*60 секунды;948;0;0;0;0;;#0;8;NAN
+Unsigned short integer;time_kab2;Стрелки Время полета часы, минуты : 0 - 60*60*12 секунды;950;0;0;0;0;;#0;8;NAN
+Float;Gam_kab2;Указатель Крен : ( град ) [-180 - +180];952;0;0;0;0;;#,##0.00;8;NAN
+Float;Tet_kab2;Указатель Тангаж : ( град ) [-90 - +90];956;0;0;0;0;;#,##0.00;8;NAN
+Float;Betta_kab2;Указатель Шарик(скольжение Nz) : [-0.2 - +0.2];960;0;0;0;0;;#,##0.00;8;NAN
+Float;CourseHorz_kab2;Указатель отклонения от заданного курса по горизонтали : -1 - указатель слева, 0 - центр, +1 - указатель справа;964;0;0;0;0;;#,##0.00;8;NAN
+Float;CourseVert_kab2;Указатель отклонения от заданного курса по вертикали : -1 - указатель внизу, 0 - центр, +1 - указатель вверху;968;0;0;0;0;;#,##0.00;8;NAN
+Float;DirGam_kab2;Указатель Вертикальная директорная стрелка  : -1 - указатель слева, 0 - центр, +1 - указатель справа;972;0;0;0;0;;#,##0.00;8;NAN
+Float;DirTet_kab2;Указатель Горизонтальная директорная стрелка  : -1 - указатель внизу, 0 - центр, +1 - указатель вверху;976;0;0;0;0;;#,##0.00;8;NAN
+Float;Course_kab2;Шкала текущего курса : ( град ) [0 - 360];980;0;0;0;0;;#,##0.00;8;NAN
+Float;ZPU_kab2;Указатель и счетчик заданного путевого угла  : ( град ) [0 - 360];984;0;0;0;0;;#,##0.00;8;NAN
+Float;Dist_kab2;Счетчик Дальность : ( км ) [0 - 999];988;0;0;0;0;;#,##0.00;8;NAN
+Float;Snos_kab2;Указатель Угол сноса : ( град ) [-30 - +30];992;0;0;0;0;;#,##0.00;8;NAN
+Float;KUR_kab2;Указатель КУР-АРК  : ( град ) [0 - 360] (Курсовой угол радиостанции измеряется по положению острого конца стрелки);996;0;0;0;0;;#,##0.00;8;NAN
+Float;GS_kab2;Указатель отклонения от равносигнальной зоны глиссадного радиомаяка : -1.0 - низ, 1.0 - верх;1000;0;0;0;0;;#,##0.00;8;NAN
+Float;LOC_kab2;Указатель отклонения от равносигнальной зоны курсового радиомаяка : -1.0 - влево, 1.0 - вправо;1004;0;0;0;0;;#,##0.00;8;NAN
+Float;ZK_kab2;Указатель заданного курса : ( град ) [0 - 360];1008;0;0;0;0;;#,##0.00;8;NAN
+Float;Vy_kab2;Указатель Вариометр ( м/с ) [-200 - +200];1012;0;0;0;0;;#,##0.00;8;NAN
+Float;Wy_kab2;Указатель Угловая скорость ( рад/с ) [-45 - +45];1016;0;0;0;0;;#,##0.00;8;NAN
+Float;Nz_kab2;Указатель Скольжение/Nz [-0.2 - +0.2];1020;0;0;0;0;;#,##0.00;8;NAN
+Float;Klinlh_kab2;Положение левого клина ( % ) [0 - 100];1024;0;0;0;0;;#,##0.00;8;NAN
+Float;Klinrh_kab2;Положение правого клина ( % ) [0 - 100];1028;0;0;0;0;;#,##0.00;8;NAN
+Float;KlinlhR_kab2;Ручное Положение левого клина ( % ) [0 - 100];1032;0;0;0;0;;#,##0.00;8;NAN
+Float;KlinrhR_kab2;Ручное Положение правого клина ( % ) [0 - 100];1036;0;0;0;0;;#,##0.00;8;NAN
+Float;Nlh_kab2;Указатель Обороты левого двигателя ( % ) [0 - 110];1040;0;0;0;0;;#,##0.00;8;NAN
+Float;Nrh_kab2;Указатель Обороты правого двигателя ( % ) [0 - 110];1044;0;0;0;0;;#,##0.00;8;NAN
+Float;T4lh_kab2;Указатель температуры газов ИТГ-1 левого двигателя : ( °C ) [0 - 1200];1048;0;0;0;0;;#,##0.00;8;NAN
+Float;T4rh_kab2;Указатель температуры газов ИТГ-1 правого двигателя : ( °C ) [0 - 1200];1052;0;0;0;0;;#,##0.00;8;NAN
+Float;pressbrakelh_kab2;Указатель Давление в тормозной пневмо-магистрали левого колеса ( кГ/см2 ) [0 - 300];1056;0;0;0;0;;#,##0.00;8;NAN
+Float;pressbrakerh_kab2;Указатель Давление в тормозной пневмо-магистрали правого колеса ( кГ/см2 )  [0 - 300];1060;0;0;0;0;;#,##0.00;8;NAN
+Float;PHydro1_kab2;Указатель отображающий состояние 1-ой гидросистемы ( кГ/см2 ) [0 - 300];1064;0;0;0;0;;#,##0.00;8;NAN
+Float;PHydro2_kab2;Указатель отображающий состояние 2-ой гидросистемы ( кГ/см2 ) [0 - 300];1068;0;0;0;0;;#,##0.00;8;NAN
+Float;PHydroAkk_kab2;Указатель отображающий состояние гидроаккумулятора ( кГ/см2 ) [0 - 300];1072;0;0;0;0;;#,##0.00;8;NAN
+Float;fuel_kab2;Указатель Запас топлива от топливомерной системы ( кг ) [0 - 5000];1076;0;0;0;0;;#,##0.00;8;NAN
+Float;flow_kab2;Указатель Запас топлива от расходомерной системы ( кг ) [0 - 12000];1080;0;0;0;0;;#,##0.00;8;NAN
+Bit field;lmp_ip_flap_lh_kab2;Лампа Выпущеного положения закрылка левого;1084;0;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_airbrake_kab2;Лампа Выпущеного положения тормозного щитка;1084;1;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_half_gear_kab2;Лампа Промежуточного положения шасси;1084;2;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_flap_rh_kab2;Лампа Выпущеного положения закрылка правого;1084;3;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_gear_kab2;Лампа Выпущеного положения передней стойки шасси;1084;4;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_le_flap_lh_kab2;Лампа Выпущеного положения предкрылка левого;1084;5;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_le_flap_rh_kab2;Лампа Выпущеного положения предкрылка правого;1084;6;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_gear_lh_kab2;Лампа Выпущеного положения левой стойки шасси;1084;7;1;0;0;;#0;8;NAN
+Bit field;lmp_ip_gear_rh_kab2;Лампа Выпущеного положения правой стойки шасси;1085;0;1;0;0;;#0;8;NAN
+Bit field;blk_alpha_kab2;Бленкер угол alpha : 1 - виден, 0 - скрыт;1086;0;1;0;0;;#0;8;NAN
+Bit field;blk_ny_kab2;Бленкер ny : 1 - виден, 0 - скрыт;1086;1;1;0;0;;#0;8;NAN
+Bit field;blk_rv_kab2;Бленкер РВ: 1 - виден, 0 - скрыт;1086;2;1;0;0;;#0;8;NAN
+Bit field;blk_kppgam_kab2;Бленкер крена : 1 - виден, 0 - скрыт;1086;3;1;0;0;;#0;8;NAN
+Bit field;blk_kpptet_kab2;Бленкер тангажа : 1 - виден, 0 - скрыт;1086;4;1;0;0;;#0;8;NAN
+Bit field;blk_pnploc_kab2;Бленкер курса : 1 - виден, 0 - скрыт;1086;5;1;0;0;;#0;8;NAN
+Bit field;blk_pnpgs_kab2;Бленкер глиссады : 1 - виден, 0 - скрыт;1086;6;1;0;0;;#0;8;NAN
+Bit field;blk_pnpzpu_kab2;Бленкер нерабочего состояния счетчика заданного путевого угла : 0 - виден, 1 - скрыт (шторка закрыта);1086;7;1;0;0;;#0;8;NAN
+Bit field;blk_pnpd_kab2;Бленкер нерабочего состояния счетчика дальности : 0 - виден, 1 - скрыт (шторка закрыта);1087;0;1;0;0;;#0;8;NAN
+Bit field;blk_pnpcourse_kab2;Бленкер отказа датчика и указателя текущего курса : 1 - виден, 0 - скрыт;1087;1;1;0;0;;#0;8;NAN
+Bit field;blk_time_kab2;Бленкер  на часах : 0 - закрыт, 1-левая половина откр, 2 - правая половина откр, 3-полностью открыт;1087;2;2;0;0;;#0;8;NAN
+Float;arr_volt_dc_kab2;Стрелка прибора В-1 вольтметр = тока : 0 - 30 Вольт;1088;0;0;0;0;;#,##0.00;8;NAN
+Float;arr_stab_lh_kab2;Стрелка ПОЛОЖЕНИЕ СТАБ. ЛЕВ градусы: -15. - +20.0;1092;0;0;0;0;;#,##0.00;8;NAN
+Float;arr_stab_rh_kab2;Стрелка ПОЛОЖЕНИЕ СТАБ. ПРАВ градусы: -15. - +20.0;1096;0;0;0;0;;#,##0.00;8;NAN
+Bit field;lmp_spoppower_kab2;Лампы шкалы мощности : 0-откл, 1-1ая лампа, ..., 15-15ая;1100;0;4;0;0;;#0;8;NAN
+Bit field;lmp_spolockon_kab2;Лампы Захват : 1-1ая лампа, 2-2ая лампа, 4-3я лампа, 8-4ая лампа;1100;4;4;0;0;;#0;8;NAN
+Bit field;lmp_spo10masterlh_kab2;Лампа 10° левого сектора шкалы пеленга;1101;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spo30masterlh_kab2;Лампа 30° левого сектора шкалы пеленга;1101;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spo50masterlh_kab2;Лампа 50° левого сектора шкалы пеленга;1101;2;1;0;0;;#0;8;NAN
+Bit field;lmp_spo90masterlh_kab2;Лампа 90° левого сектора шкалы пеленга;1101;3;1;0;0;;#0;8;NAN
+Bit field;lmp_spo10masterrh_kab2;Лампа 10° правого сектора шкалы пеленга;1101;4;1;0;0;;#0;8;NAN
+Bit field;lmp_spo30masterrh_kab2;Лампа 30° правого сектора шкалы пеленга;1101;5;1;0;0;;#0;8;NAN
+Bit field;lmp_spo50masterrh_kab2;Лампа 50° правого сектора шкалы пеленга;1101;6;1;0;0;;#0;8;NAN
+Bit field;lmp_spo90masterrh_kab2;Лампа 90° правого сектора шкалы пеленга;1101;7;1;0;0;;#0;8;NAN
+Bit field;lmp_spo10lh_kab2;Лампа соответствующая 10° левого сектора шкалы пеленга;1102;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spo30lh_kab2;Лампа соответствующая 30° левого сектора шкалы пеленга;1102;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spo50lh_kab2;Лампа соответствующая 50° левого сектора шкалы пеленга;1102;2;1;0;0;;#0;8;NAN
+Bit field;lmp_spo90lh_kab2;Лампа соответствующая 90° левого сектора шкалы пеленга;1102;3;1;0;0;;#0;8;NAN
+Bit field;lmp_spo10rh_kab2;Лампа соответствующая 10° правого сектора шкалы пеленга;1102;4;1;0;0;;#0;8;NAN
+Bit field;lmp_spo30rh_kab2;Лампа соответствующая 30° правого сектора шкалы пеленга;1102;5;1;0;0;;#0;8;NAN
+Bit field;lmp_spo50rh_kab2;Лампа соответствующая 50° правого сектора шкалы пеленга;1102;6;1;0;0;;#0;8;NAN
+Bit field;lmp_spo90rh_kab2;Лампа соответствующая 90° правого сектора шкалы пеленга;1102;7;1;0;0;;#0;8;NAN
+Bit field;lmp_spook_kab2;Лампа исправности;1103;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spotop_kab2;Лампа 'В';1103;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spobottom_kab2;Лампа 'Н';1103;2;1;0;0;;#0;8;NAN
+Bit field;lmp_sporearmasterlh_kab2;Лампа заднего левого сектора шкалы главного пеленга;1103;3;1;0;0;;#0;8;NAN
+Bit field;lmp_sporearmasterrh_kab2;Лампа заднего правого сектора шкалы главного пеленга;1103;4;1;0;0;;#0;8;NAN
+Bit field;lmp_sporearlh_kab2;Лампа заднего левого сектора шкалы пеленга;1103;5;1;0;0;;#0;8;NAN
+Bit field;lmp_sporearrh_kab2;Лампа заднего правого сектора шкалы пеленга;1103;6;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterp_kab2;Лампа 'П';1103;7;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterz_kab2;Лампа 'З';1104;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterx_kab2;Лампа 'Х';1104;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterh_kab2;Лампа 'Н';1104;2;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterf_kab2;Лампа 'F';1104;3;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterc_kab2;Лампа 'C';1104;4;1;0;0;;#0;8;NAN
+Bit field;lmp_spop_kab2;Лампа соответствующая 'П';1104;5;1;0;0;;#0;8;NAN
+Bit field;lmp_spoz_kab2;Лампа соответствующая 'З';1104;6;1;0;0;;#0;8;NAN
+Bit field;lmp_spox_kab2;Лампа соответствующая 'Х';1104;7;1;0;0;;#0;8;NAN
+Bit field;lmp_spoh_kab2;Лампа соответствующая 'Н';1105;0;1;0;0;;#0;8;NAN
+Bit field;lmp_spof_kab2;Лампа соответствующая 'F';1105;1;1;0;0;;#0;8;NAN
+Bit field;lmp_spoc_kab2;Лампа соответствующая 'C';1105;2;1;0;0;;#0;8;NAN
+Bit field;lmp_sposoundoff_kab2;Лампа Звук откл;1105;3;1;0;0;;#0;8;NAN
+Bit field;lmp_spomasterpos_kab2;Лампа Позиция главной РЛС;1105;4;1;0;0;;#0;8;NAN
+Bit field;ekran_code;Код сообщения системы ЭКРАН;1106;0;8;0;0;;#0;8;NAN
+Bit field;FrontPanelState;Состояние панели TNL;1127;0;8;0;0;;#0;8;NAN
+Bit field;lmp_trimble_nav;Лампа Nav;1128;0;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_apt_vor;Кнопка Apt/Vor;1128;1;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_fpl;Лампа Fpl;1128;2;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_wrn;Лампа Wrn;1128;3;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_aux;Лампа Aux;1128;4;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_msg;Лампа Msg;1128;5;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_wpt;Лампа Wpt;1129;0;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_calc;Лампа Calc;1129;1;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_adv;Лампа Adv;1129;2;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_dto;Лампа D->;1129;3;1;0;0;;#0;8;NAN
+Bit field;lmp_trimble_ent;Лампа Ent;1129;4;1;0;0;;#0;8;NAN
+Bit field;trimble_contrast;Контраст панели TNL [0-255];1130;0;8;0;0;;#0;8;NAN
+Bit field;trimble_start_line;Стартовая строка панели TNL;1131;0;8;0;0;;#0;8;NAN
+Bit field;trimble_page;Номер страницы памяти для строки trimble_data;1132;0;8;0;0;;#0;8;NAN
+String;trimble_data;1-я строка дисплея 20 символов;1133;0;20;0;0;;;8;NAN
+String;trimble_data;2-я строкф дисплея 20 символов;1153;0;40;0;0;;;8;NAN
+Float;fi_tekzad_scale;Подвижная шкала Увод Fiтек Fiзад А/КУР [0-3600];1181;0;0;0;0;;#0;8;NAN
+Bit field;cabMode;режим работы кабины: 0-Монитор 1-Тест 2-Кабина;1221;0;2;0;0;;#0;8;NAN
+Bit field;cabNum;0-1я кабина открыта 1-2я кабина открыта;1221;2;1;0;0;;#0;8;NAN
+Integer;VCVisible;Признак видимости кабины для РМИ;1222;0;0;0;0;;#0;8;NAN

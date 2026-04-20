@@ -1,0 +1,1064 @@
+{
+    "Su_35": {
+        "Buttons": [
+            {
+                "height": 48,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 48,
+                "x": 597.4999910965563,
+                "y": 772.4999884888532,
+                "z": 10
+            },
+            {
+                "height": 48,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 48,
+                "x": 723.9999891966582,
+                "y": 773.4999884888532,
+                "z": 10
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 722.4999892339112,
+                "y": 821.2499877624214,
+                "z": 8
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 721.7499892152847,
+                "y": 872.4999869987371,
+                "z": 6
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 659.9999901652337,
+                "y": 871.499986998737,
+                "z": 8
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 659.9999901652337,
+                "y": 822.4999877437949,
+                "z": 10
+            },
+            {
+                "height": 39,
+                "rotation": -90,
+                "subtype": "red_2",
+                "type": "Buttons",
+                "width": 39,
+                "x": 1178.2499824725096,
+                "y": 583.7499913014474,
+                "z": 0
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 507.4999924376608,
+                "y": 793.7499881722034,
+                "z": 10
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 507.4999924376608,
+                "y": 844.9999874085189,
+                "z": 10
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 508.74999241903436,
+                "y": 897.4999866262079,
+                "z": 9
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 248.74999629333627,
+                "y": 984.9999853223563,
+                "z": 2
+            },
+            {
+                "height": 53,
+                "rotation": 270,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 248.49999631196272,
+                "y": 938.749986011535,
+                "z": 3
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 248.74999629333627,
+                "y": 892.2499867193403,
+                "z": 4
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 248.74999629333627,
+                "y": 843.7499874271455,
+                "z": 5
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 248.74999629333627,
+                "y": 797.4999881163242,
+                "z": 6
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 179.9999973922968,
+                "y": 943.7499859370292,
+                "z": 4
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 130.7499980814755,
+                "y": 943.7499859370292,
+                "z": 8
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 181.24999729916453,
+                "y": 897.4999866262079,
+                "z": 5
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 129.99999806284904,
+                "y": 896.2499866448345,
+                "z": 8
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 179.99999731779099,
+                "y": 847.4999873712661,
+                "z": 5
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 131.2499980442226,
+                "y": 847.4999873712661,
+                "z": 7
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 179.99999731779099,
+                "y": 799.9999880790713,
+                "z": 7
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 131.24999804422248,
+                "y": 797.4999881163242,
+                "z": 9
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 180.49999728053808,
+                "y": 992.4999852105976,
+                "z": 2
+            },
+            {
+                "height": 53,
+                "rotation": -90,
+                "subtype": "black_release",
+                "type": "Buttons",
+                "width": 53,
+                "x": 131.2499980442226,
+                "y": 989.9999852478506,
+                "z": 6
+            },
+            {
+                "height": 82,
+                "rotation": 0,
+                "subtype": "red_withLid",
+                "type": "Buttons",
+                "width": 44,
+                "x": 996.249985154718,
+                "y": 329.99999508261686,
+                "z": 8
+            }
+        ],
+        "Substrates": [
+            {
+                "height": 548,
+                "rotation": 0,
+                "subtype": "Нижняя часть фона001",
+                "type": "Substrates",
+                "width": 1443,
+                "x": 2.500000186264117,
+                "y": 557.2499997578561,
+                "z": 0
+            },
+            {
+                "height": 548,
+                "rotation": 0,
+                "subtype": "Верхняя часть фона001",
+                "type": "Substrates",
+                "width": 1443,
+                "x": 3.7500001676380634,
+                "y": 9.999999850988388,
+                "z": 0
+            },
+            {
+                "height": 515,
+                "rotation": 0,
+                "subtype": "ПодложкаПодБлок_001",
+                "type": "Substrates",
+                "width": 99,
+                "x": 19.999999701976776,
+                "y": 576.2499914132061,
+                "z": 0
+            },
+            {
+                "height": 516,
+                "rotation": 0,
+                "subtype": "ПодложкаПодБлок_002",
+                "type": "Substrates",
+                "width": 175,
+                "x": 128.74999808147555,
+                "y": 574.9999914318325,
+                "z": 0
+            },
+            {
+                "height": 515,
+                "rotation": 0,
+                "subtype": "ПодложкаПодБлок_003",
+                "type": "Substrates",
+                "width": 254,
+                "x": 310.4999954178928,
+                "y": 573.499991469085,
+                "z": 0
+            },
+            {
+                "height": 515,
+                "rotation": 0,
+                "subtype": "ПодложкаПодБлок_004",
+                "type": "Substrates",
+                "width": 455,
+                "x": 568.7499915249645,
+                "y": 574.9999914318324,
+                "z": 0
+            },
+            {
+                "height": 514,
+                "rotation": 0,
+                "subtype": "ПодложкаПодБлок_005",
+                "type": "Substrates",
+                "width": 209,
+                "x": 1027.4999846890569,
+                "y": 577.4999913945796,
+                "z": 0
+            },
+            {
+                "height": 246,
+                "rotation": 0,
+                "subtype": "ПодложкаПодБлок_008",
+                "type": "Substrates",
+                "width": 150,
+                "x": 11.249999832361937,
+                "y": 304.99999545514584,
+                "z": 0
+            },
+            {
+                "height": 317,
+                "rotation": 0,
+                "subtype": "ПодложкаПодБлок_007",
+                "type": "Substrates",
+                "width": 415,
+                "x": 163.74999755993485,
+                "y": 234.99999649822718,
+                "z": 0
+            },
+            {
+                "height": 422,
+                "rotation": 0,
+                "subtype": "ПодложкаПодБлок_009",
+                "type": "Substrates",
+                "width": 720,
+                "x": 581.2499913387002,
+                "y": 132.49999802559626,
+                "z": 0
+            },
+            {
+                "height": 399,
+                "rotation": 0,
+                "subtype": "СредняяПодложка001",
+                "type": "Substrates",
+                "width": 87,
+                "x": 31.249999534338713,
+                "y": 668.7499900348486,
+                "z": 0
+            },
+            {
+                "height": 130,
+                "rotation": 0,
+                "subtype": "Ruchka",
+                "type": "Substrates",
+                "width": 85,
+                "x": 73.74999890103936,
+                "y": 349.9999947845936,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 30,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 11.249999832361937,
+                "y": 306.24999543651944,
+                "z": 6
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 135,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 140.74999793246388,
+                "y": 307.9999953806401,
+                "z": 0
+            },
+            {
+                "height": 22,
+                "rotation": 35,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 13.749999795109034,
+                "y": 523.749992195517,
+                "z": 2
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": -65,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 138.74999793246388,
+                "y": 524.9999921768906,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 140,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 22.499999664723873,
+                "y": 579.9999913573267,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 40,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 96.24999856576324,
+                "y": 579.4999913945796,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 35,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 19.999999701976776,
+                "y": 1068.7499840743837,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": -45,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 96.24999856576324,
+                "y": 1067.4999840930102,
+                "z": 0
+            },
+            {
+                "height": 101,
+                "rotation": 0,
+                "subtype": "ПодложкаПодБлок_006",
+                "type": "Substrates",
+                "width": 407,
+                "x": 167.9999973922968,
+                "y": 376.9999948590994,
+                "z": 0
+            },
+            {
+                "height": 389,
+                "rotation": 0,
+                "subtype": "СредняяПодложка002",
+                "type": "Substrates",
+                "width": 170,
+                "x": 132.74999808147572,
+                "y": 677.4999899789693,
+                "z": 0
+            },
+            {
+                "height": 451,
+                "rotation": 0,
+                "subtype": "СредняяПодложка003",
+                "type": "Substrates",
+                "width": 254,
+                "x": 311.49999534338724,
+                "y": 614.9999908357861,
+                "z": 0
+            },
+            {
+                "height": 124,
+                "rotation": 0,
+                "subtype": "СредняяПодложка005",
+                "type": "Substrates",
+                "width": 176,
+                "x": 1096.2499836646016,
+                "y": 426.24999364838004,
+                "z": 9
+            },
+            {
+                "height": 127,
+                "rotation": 0,
+                "subtype": "СредняяПодложка004",
+                "type": "Substrates",
+                "width": 317,
+                "x": 954.9999857693906,
+                "y": 292.4999956414104,
+                "z": 6
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 75,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 96.24999856576324,
+                "y": 644.9999903887513,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": -15,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 128.7499980814755,
+                "y": 577.4999913945796,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 20,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 281.2499958090485,
+                "y": 576.2499914132061,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 30,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 128.7499980814755,
+                "y": 1068.9999840557577,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": -10,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 281.2499958090485,
+                "y": 1068.7499840743842,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": -70,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 309.99999538064014,
+                "y": 576.2499914132061,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 30,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 541.2499919347466,
+                "y": 578.7499913759532,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": -30,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 541.2499919347466,
+                "y": 1067.4999840930107,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 45,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 311.2499953620137,
+                "y": 1067.4999840930104,
+                "z": 0
+            },
+            {
+                "height": 166,
+                "rotation": 0,
+                "subtype": "П-образнаяСредняяПодложка003",
+                "type": "Substrates",
+                "width": 216,
+                "x": 573.7499914504588,
+                "y": 749.9999888241293,
+                "z": 0
+            },
+            {
+                "height": 145,
+                "rotation": 0,
+                "subtype": "МиниПодложка_под_крутилку_двенадцать_положений_круглая",
+                "type": "Substrates",
+                "width": 146,
+                "x": 1086.2499838136137,
+                "y": 736.2499890290203,
+                "z": 0
+            },
+            {
+                "height": 48,
+                "rotation": 0,
+                "subtype": "МиниПодложка_под_тумблер_круглая",
+                "type": "Substrates",
+                "width": 49,
+                "x": 1047.4999843910336,
+                "y": 834.9999875575306,
+                "z": 0
+            },
+            {
+                "height": 48,
+                "rotation": 0,
+                "subtype": "МиниПодложка_под_тумблер_круглая",
+                "type": "Substrates",
+                "width": 49,
+                "x": 1051.2499843351543,
+                "y": 894.9999866634608,
+                "z": 0
+            },
+            {
+                "height": 48,
+                "rotation": 0,
+                "subtype": "МиниПодложка_под_тумблер_круглая",
+                "type": "Substrates",
+                "width": 49,
+                "x": 1124.9999832361937,
+                "y": 622.4999907240274,
+                "z": 0
+            },
+            {
+                "height": 48,
+                "rotation": 0,
+                "subtype": "МиниПодложка_под_тумблер_круглая",
+                "type": "Substrates",
+                "width": 49,
+                "x": 1127.4999831989408,
+                "y": 679.9999898672106,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 0,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 569.9999915063382,
+                "y": 577.4999913945796,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 65,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 772.4999884888531,
+                "y": 578.7499913759532,
+                "z": 0
+            },
+            {
+                "height": 21.954545454545457,
+                "rotation": 30,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 571.2499914877118,
+                "y": 1067.4999840930104,
+                "z": 0
+            },
+            {
+                "height": 22,
+                "rotation": -40,
+                "subtype": "7",
+                "type": "Substrates",
+                "width": 21,
+                "x": 773.7499884702266,
+                "y": 1066.2499841116366,
+                "z": 0
+            },
+            {
+                "height": 60,
+                "rotation": 0,
+                "subtype": "RigtBortUp_Sub001",
+                "type": "Substrates",
+                "width": 400,
+                "x": 171,
+                "y": 380,
+                "z": 0
+            }
+        ],
+        "Texts": [
+            {
+                "height": 18.732394366197184,
+                "rotation": -90,
+                "subtype": "Обогрев",
+                "type": "Texts",
+                "width": 70,
+                "x": 6.2499999068677425,
+                "y": 736.2499890290201,
+                "z": 0
+            },
+            {
+                "height": 13.636363636363637,
+                "rotation": -90,
+                "subtype": "PvdOsnovn",
+                "type": "Texts",
+                "width": 150,
+                "x": -18,
+                "y": 743,
+                "z": 0
+            },
+            {
+                "height": 16,
+                "rotation": -90,
+                "subtype": "DAY",
+                "type": "Texts",
+                "width": 30,
+                "x": 57,
+                "y": 712,
+                "z": 0
+            },
+            {
+                "height": 16,
+                "rotation": -90,
+                "subtype": "PPD",
+                "type": "Texts",
+                "width": 30,
+                "x": 56,
+                "y": 780,
+                "z": 0
+            },
+            {
+                "height": 20,
+                "rotation": -90,
+                "subtype": "KP",
+                "type": "Texts",
+                "width": 25,
+                "x": 56.24999916180968,
+                "y": 1041.2499844841657,
+                "z": 0
+            },
+            {
+                "height": 16,
+                "rotation": -90,
+                "subtype": "VEDYSH",
+                "type": "Texts",
+                "width": 50,
+                "x": 28.749999497086037,
+                "y": 1014.9999848753216,
+                "z": 0
+            },
+            {
+                "height": 16,
+                "rotation": -90,
+                "subtype": "VEDOM",
+                "type": "Texts",
+                "width": 50,
+                "x": 43.99999932944763,
+                "y": 979.2499854527415,
+                "z": 0
+            },
+            {
+                "height": 22,
+                "rotation": -90,
+                "subtype": "Rezerv_PVD",
+                "type": "Texts",
+                "width": 140,
+                "x": -24.99999962747097,
+                "y": 431.24999357387446,
+                "z": 0
+            },
+            {
+                "height": 21,
+                "rotation": -90,
+                "subtype": "Poverni_vlevo",
+                "type": "Texts",
+                "width": 205,
+                "x": -36.249999459832566,
+                "y": 399.9999940395355,
+                "z": 0
+            },
+            {
+                "height": 21,
+                "rotation": 0,
+                "subtype": "Pitanie",
+                "type": "Texts",
+                "width": 160,
+                "x": 291,
+                "y": 383,
+                "z": 0
+            },
+            {
+                "height": 16,
+                "rotation": 0,
+                "subtype": "Ekran",
+                "type": "Texts",
+                "width": 45,
+                "x": 172,
+                "y": 417,
+                "z": 0
+            },
+            {
+                "height": 30,
+                "rotation": 0,
+                "subtype": "Radio_UKV_KV",
+                "type": "Texts",
+                "width": 66,
+                "x": 219,
+                "y": 406,
+                "z": 0
+            },
+            {
+                "height": 17,
+                "rotation": 0,
+                "subtype": "Opoznavan",
+                "type": "Texts",
+                "width": 75,
+                "x": 287,
+                "y": 415,
+                "z": 0
+            },
+            {
+                "height": 18,
+                "rotation": 0,
+                "subtype": "Indikac",
+                "type": "Texts",
+                "width": 60,
+                "x": 364,
+                "y": 415,
+                "z": 0
+            },
+            {
+                "height": 20,
+                "rotation": 0,
+                "subtype": "OPS",
+                "type": "Texts",
+                "width": 35,
+                "x": 425,
+                "y": 414,
+                "z": 0
+            },
+            {
+                "height": 19,
+                "rotation": 0,
+                "subtype": "naveden",
+                "type": "Texts",
+                "width": 60,
+                "x": 461,
+                "y": 416,
+                "z": 0
+            },
+            {
+                "height": 32,
+                "rotation": 0,
+                "subtype": "SYO_oborona",
+                "type": "Texts",
+                "width": 50,
+                "x": 523,
+                "y": 406,
+                "z": 0
+            }
+        ],
+        "Toggle": [
+            {
+                "height": 46,
+                "rotation": -125,
+                "subtype": "Round_DefaultTumbler_100",
+                "type": "Toggle",
+                "width": 41,
+                "x": 82.4999987706542,
+                "y": 902.7499865330757,
+                "z": 0
+            },
+            {
+                "height": 46,
+                "rotation": -135,
+                "subtype": "Round_DefaultTumbler_100",
+                "type": "Toggle",
+                "width": 41,
+                "x": 82.4999987706542,
+                "y": 998.9999851733447,
+                "z": 0
+            },
+            {
+                "height": 54,
+                "rotation": 0,
+                "subtype": "Toggle_1",
+                "type": "Toggle",
+                "width": 54,
+                "x": 1171.2499825470154,
+                "y": 888.7499867565931,
+                "z": 0
+            }
+        ],
+        "Tumblers": [
+            {
+                "height": 74,
+                "rotation": -90,
+                "subtype": "Yellow_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 30,
+                "x": 86.25000005587935,
+                "y": 685,
+                "z": 3
+            },
+            {
+                "height": 74,
+                "rotation": -90,
+                "subtype": "Yellow_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 30,
+                "x": 87.75000001862645,
+                "y": 751,
+                "z": 3
+            },
+            {
+                "height": 89,
+                "rotation": -90,
+                "subtype": "Yellow_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 30,
+                "x": 1136.2499830685556,
+                "y": 601.2499910406771,
+                "z": 0
+            },
+            {
+                "height": 89,
+                "rotation": -90,
+                "subtype": "Yellow_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 30,
+                "x": 1138.7499830313027,
+                "y": 659.9999901652338,
+                "z": 0
+            },
+            {
+                "height": 89,
+                "rotation": -90,
+                "subtype": "Yellow_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 30,
+                "x": 1058.7499842233956,
+                "y": 814.9999878555537,
+                "z": 0
+            },
+            {
+                "height": 89,
+                "rotation": -90,
+                "subtype": "Yellow_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 30,
+                "x": 1062.4999841675162,
+                "y": 874.9999869614841,
+                "z": 0
+            },
+            {
+                "height": 89,
+                "rotation": 0,
+                "subtype": "Yellow_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 30,
+                "x": 534.2499919347465,
+                "y": 416.2499943189323,
+                "z": 2
+            },
+            {
+                "height": 89,
+                "rotation": 0,
+                "subtype": "Yellow_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 30,
+                "x": 476.49999310821306,
+                "y": 417.2499943189323,
+                "z": 2
+            },
+            {
+                "height": 89,
+                "rotation": 0,
+                "subtype": "Yellow_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 30,
+                "x": 429.4999937042595,
+                "y": 416.99999433755875,
+                "z": 2
+            },
+            {
+                "height": 89,
+                "rotation": 0,
+                "subtype": "Blue_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 31,
+                "x": 377.24999484047305,
+                "y": 417.2499943189323,
+                "z": 5
+            },
+            {
+                "height": 89,
+                "rotation": 0,
+                "subtype": "Blue_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 31,
+                "x": 306.2499954365195,
+                "y": 417.2499943189323,
+                "z": 2
+            },
+            {
+                "height": 89,
+                "rotation": 0,
+                "subtype": "Blue_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 31,
+                "x": 177.74999733641744,
+                "y": 418.49999430030584,
+                "z": 2
+            },
+            {
+                "height": 89,
+                "rotation": 0,
+                "subtype": "Blue_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 31,
+                "x": 215.99999679625034,
+                "y": 418.49999430030584,
+                "z": 2
+            },
+            {
+                "height": 89,
+                "rotation": 0,
+                "subtype": "Blue_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 31,
+                "x": 255.99999627470982,
+                "y": 418.2499943189323,
+                "z": 2
+            }
+        ]
+    }
+}

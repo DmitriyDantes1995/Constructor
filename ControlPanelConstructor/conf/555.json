@@ -1,0 +1,18 @@
+{
+    "central_panel": [
+        {
+            "fullPath": "Podlogka_cnt_panel.svg",
+            "height": 1078,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "central_panel",
+            "type": "central_panel",
+            "width": 1355,
+            "x": 8.700000000000045,
+            "y": -35.02499999999998,
+            "z": 100
+        }
+    ]
+}

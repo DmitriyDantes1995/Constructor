@@ -1,0 +1,28 @@
+{
+    "Su_35": {
+        "Lamps": [
+            {
+                "height": 49,
+                "name": "tbl_illumination_ki",
+                "rotation": 0,
+                "subtype": "Blue_lb_0",
+                "type": "Lamps",
+                "width": 48,
+                "x": 151,
+                "y": 183,
+                "z": 1
+            },
+            {
+                "height": 49,
+                "name": "tbl_illumination_ki",
+                "rotation": 0,
+                "subtype": "Green_lb_0",
+                "type": "Lamps",
+                "width": 48,
+                "x": 268,
+                "y": 99,
+                "z": 1
+            }
+        ]
+    }
+}

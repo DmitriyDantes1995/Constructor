@@ -1,0 +1,14 @@
+﻿{
+"comment" : "Настройка транспорта клиента",
+	"servers" : {
+		"include" : [
+			"ssb_transport.jdata"
+		]
+	},
+	"include" : [
+	],
+	"qubitserver" : {
+		"initdata" : {
+		}
+	}	
+}

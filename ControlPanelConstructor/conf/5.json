@@ -1,0 +1,25 @@
+{
+    "Combo": [
+        {
+            "customProperties": {
+                "beakAngle": "beakAn33",
+                "rotaryDialAngle": 0,
+                "thinNeedleAngle": "thinNeedleAn11",
+                "trapezeAngle": 0,
+                "wideNeedleAngle": "wideNeedle22"
+            },
+            "fullPath": "C:/Projects/ControlPanelConstructor/components/Su_25/cab_1/Central_bort/Combo.qml",
+            "height": 695.55,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "Combo",
+            "type": "Combo",
+            "width": 690.45,
+            "x": 201.97500000000014,
+            "y": 153.2000000000001,
+            "z": 100
+        }
+    ]
+}

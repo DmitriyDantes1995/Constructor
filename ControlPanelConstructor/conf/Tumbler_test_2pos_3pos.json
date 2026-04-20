@@ -1,0 +1,32 @@
+{
+    "Su_35": {
+        "2pos": [
+            {
+                "height": 60,
+                "name": "tbl_illumination_ki",
+                "property": "Default",
+                "rotation": 0,
+                "subtype": "2pos_Blue_Tumbler_0",
+                "type": "2pos",
+                "width": 21,
+                "x": 115,
+                "y": 128,
+                "z": 1
+            }
+        ],
+        "3pos": [
+            {
+                "height": 215,
+                "name": "btn_lamptest",
+                "property": "Default",
+                "rotation": 0,
+                "subtype": "3pos_GrayTumblerWithSquare_0",
+                "type": "3pos",
+                "width": 115,
+                "x": 181,
+                "y": 74,
+                "z": 1
+            }
+        ]
+    }
+}

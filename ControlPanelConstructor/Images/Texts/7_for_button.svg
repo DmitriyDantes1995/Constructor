@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1">
+<rect x="0.0" y="0.0" width="55.0" height="70.0" fill="#4D4D4D" style="fill-opacity: 1.00"/>"
+<path d="
+  M 44.9 26.8 L 25.1 64.0 L 12.1 64.0 L 32.8 26.3 L 10.7 26.3 L 10.7 17.5 L 44.9 17.5 z"
+stroke-width="2.0" stroke="#FFFFFF" style="stroke-opacity: 0.00; stroke-linecap: round;" fill="none"
+/>
+<path d="
+  M 44.9 26.8 L 25.1 64.0 L 12.1 64.0 L 32.8 26.3 L 10.7 26.3 L 10.7 17.5 L 44.9 17.5"
+ fill="#FFFFFF" style="fill-opacity: 1.00"
+/>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<RCC>
+    <qresource prefix="/">
+        <file alias="ComponentForCreation.qml">ComponentForCreation.qml</file>
+        <file alias="MainConstruct.qml">MainConstruct.qml</file>
+        <file alias="MainView.qml">MainView.qml</file>
+        <file alias="main.qml">main.qml</file>
+        <file alias="Test_Create_Component.qml">Test_Create_Component.qml</file>
+        <file alias="Test_create_component_btn.qml">Test_create_component_btn.qml</file>
+        <file alias="Test_create_component_lamp.qml">Test_create_component_lamp.qml</file>
+        <file alias="Test_create_component_toggle.qml">Test_create_component_toggle.qml</file>
+        <file alias="Test_create_component_tumb_2pos.qml">Test_create_component_tumb_2pos.qml</file>
+        <file alias="Test_create_component_tumb_lid.qml">Test_create_component_tumb_lid.qml</file>
+        <file alias="MainMenuConstr.qml">MainMenuConstr.qml</file>
+        <file alias="MainMenuView.qml">MainMenuView.qml</file>
+        <file alias="ListViewModelSub.qml">ListViewModelSub.qml</file>
+        <file alias="ListVIewModelTumb.qml">ListVIewModelTumb.qml</file>
+        <file alias="ListViewModelLamps.qml">ListViewModelLamps.qml</file>
+        <file alias="ListViewModelButt.qml">ListViewModelButt.qml</file>
+        <file alias="ListViewModelToggle.qml">ListViewModelToggle.qml</file>
+        <file alias="ListViewModelText.qml">ListViewModelText.qml</file>
+        <file alias="Test_create_component_text.qml">Test_create_component_text.qml</file>
+        <file alias="MainObjectControlConstruct.qml">MainObjectControlConstruct.qml</file>
+        <file alias="MainPressets.qml">MainPressets.qml</file>
+        <file alias="CustomButtons_Presset.qml">CustomButtons_Presset.qml</file>
+        <file alias="MainMenuPressets.qml">MainMenuPressets.qml</file>
+        <file alias="CustomToggles_Presset.qml">CustomToggles_Presset.qml</file>
+        <file alias="Test_create_component_tumb_3pos.qml">Test_create_component_tumb_3pos.qml</file>
+        <file alias="CustomComponents/Tumblers_CheckBox.qml">CustomComponents/Tumblers_CheckBox.qml</file>
+        <file alias="CustomComponents/Arrow_set.qml">CustomComponents/Arrow_set.qml</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,33 @@
+﻿{
+    "comment" : "Настройка транспорта клиента",
+    "id" : "RaNet_adapter",
+    "transport" : {
+        "include" : [
+            "ssb_transport.jdata"
+        ]
+    },
+    "avalible" : {
+        "counter"  : "shmFrameCount"
+    },    
+    "shmadapter" : {
+        "import" : [{
+				    "include" : [
+			],
+            "shm_name" : "RaNETFileMappingObject",
+            "comment" : "Начало блока модели смещение 42* 65536 = 2752512",
+            "offset" : 0,
+            "data" : [
+                ]
+        }],
+		"export" : [{
+					"include" : [
+					"ModelKab.jdata"
+					],
+			"shm_name" : "RaNETFileMappingObject",
+            "comment" : "Начало блока модели смещение 42* 65536 = 2752512",
+            "offset" : 0,
+			"data" : [
+				]
+		}]
+		}
+}

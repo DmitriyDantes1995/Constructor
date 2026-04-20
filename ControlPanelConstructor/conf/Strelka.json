@@ -1,0 +1,70 @@
+{
+    "Su_35": {
+        "2pos": [
+            {
+                "height": 60,
+                "name": "tbl_illumination_ki",
+                "rotation": 0,
+                "subtype": "2pos_Blue_Tumbler_0",
+                "type": "2pos",
+                "width": 21,
+                "x": 115,
+                "y": 128,
+                "z": 1
+            }
+        ],
+        "3pos": [
+            {
+                "height": 215,
+                "name": "btn_lamptest",
+                "rotation": 0,
+                "subtype": "3pos_GrayTumblerWithSquare_0",
+                "type": "3pos",
+                "width": 115,
+                "x": 181,
+                "y": 74,
+                "z": 1
+            }
+        ],
+        "Substrates": [
+            {
+                "height": 332,
+                "name": "custom_type003",
+                "property": "Default",
+                "rotation": 0,
+                "subtype": "RightBort001_new",
+                "type": "Substrates",
+                "width": 515,
+                "x": 102,
+                "y": 421,
+                "z": 1
+            },
+            {
+                "height": 60,
+                "name": "custom_type004",
+                "property": "Default",
+                "rotation": 0,
+                "subtype": "Pribor001",
+                "type": "Substrates",
+                "width": 60,
+                "x": 225,
+                "y": 557,
+                "z": 1
+            }
+        ],
+        "Toggles": [
+            {
+                "height": 61,
+                "name": "rst_dinstr_bright",
+                "property": [110,180],
+                "rotation": -110,
+                "subtype": "Arrow_Voltmeter_001",
+                "type": "Toggles",
+                "width": 61,
+                "x": 225,
+                "y": 561,
+                "z": 1
+            }
+        ]
+    }
+}

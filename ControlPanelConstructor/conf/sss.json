@@ -1,0 +1,18 @@
+{
+    "Combo": [
+        {
+            "fullPath": "C:/Projects/ControlPanelConstructor/components/Su_25/cab_1/Central_bort/Combo.qml",
+            "height": 695.55,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "Combo",
+            "type": "Combo",
+            "width": 690.45,
+            "x": 340.975,
+            "y": 156.20000000000005,
+            "z": 100
+        }
+    ]
+}

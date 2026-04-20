@@ -1,0 +1,12 @@
+﻿{
+	"comment" : "Настройка транспорта клиента",
+	"id" : "gui",
+	"transport" : {
+		"include" : [
+			"transport.jdata"
+		]
+		},
+	"gui" : {
+
+	}
+}

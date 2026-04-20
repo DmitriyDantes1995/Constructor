@@ -1,0 +1,41 @@
+{
+    "Combo": [
+        {
+            "customProperties": {
+                "beakAngle": 0,
+                "thinNeedleAngle": 0,
+                "wideNeedleAngle": 0
+            },
+            "fullPath": "C:/Projects/ControlPanelConstructor/components/Su_25/cab_1/Central_bort/Combo.qml",
+            "height": 695.55,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "Combo",
+            "type": "Combo",
+            "width": 690.45,
+            "x": 340.975,
+            "y": 156.20000000000005,
+            "z": 100
+        }
+    ],
+    "central_panel": [
+        {
+            "customProperties": {
+            },
+            "fullPath": "C:/Projects/ControlPanelConstructor/components/Su_25/cab_1/Central_bort/central_panel.qml",
+            "height": 1078,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "central_panel",
+            "type": "central_panel",
+            "width": 1355,
+            "x": 8.700000000000045,
+            "y": -35.02499999999998,
+            "z": 100
+        }
+    ]
+}

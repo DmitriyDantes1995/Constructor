@@ -1,0 +1,47 @@
+{
+    "Pribor_2": [
+        {
+            "height": 212,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "Pribor_2",
+            "type": "Pribor_2",
+            "width": 211,
+            "x": 580.7,
+            "y": 397.975,
+            "z": 100
+        }
+    ],
+    "Pribor_3": [
+        {
+            "height": 115.04424778761062,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "Pribor_3",
+            "type": "Pribor_3",
+            "width": 100,
+            "x": 182.70000000000005,
+            "y": 358.97499999999997,
+            "z": 100
+        }
+    ],
+    "central_panel": [
+        {
+            "height": 1078,
+            "name": "",
+            "property": "",
+            "rotation": 0,
+            "steps": "",
+            "subtype": "central_panel",
+            "type": "central_panel",
+            "width": 1355,
+            "x": -5.2999999999999545,
+            "y": -5.024999999999977,
+            "z": 100
+        }
+    ]
+}

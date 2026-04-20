@@ -1,0 +1,28 @@
+{
+    "comment": "Начало блока ModelKab смещение 8* 65536 = 524288",
+    "data": [
+        {
+            "comment": "Переключатель ОСВЕЩЕНИЕ КИ-13",
+            "data": [
+                {
+                    "bitcount": 1,
+                    "bitoffset": 0,
+                    "offset": 175
+                }
+            ],
+            "id": "tbl_illumination_ki"
+        },
+        {
+            "comment": "Стрелка прибора В-1 вольтметр = тока : 0 - 30 Вольт",
+            "data": [
+                {
+                    "offset": 712,
+                    "size": 4
+                }
+            ],
+			"type": "float",
+            "id": "arr_volt_dc"
+        }
+    ],
+    "offset": 524288
+}

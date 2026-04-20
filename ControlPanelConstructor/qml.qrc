@@ -1,0 +1,34 @@
+<RCC>
+    <qresource prefix="/">
+        <file>ComponentForCreation.qml</file>
+        <file>MainConstruct.qml</file>
+        <file>MainView.qml</file>
+        <file>main.qml</file>
+        <file>Test_Create_Component.qml</file>
+        <file>Test_create_component_btn.qml</file>
+        <file>Test_create_component_lamp.qml</file>
+        <file>Test_create_component_toggle.qml</file>
+        <file>Test_create_component_tumb_2pos.qml</file>
+        <file>Test_create_component_tumb_lid.qml</file>
+        <file>MainMenuConstr.qml</file>
+        <file>MainMenuView.qml</file>
+        <file>ListViewModelSub.qml</file>
+        <file>ListVIewModelTumb.qml</file>
+        <file>ListViewModelLamps.qml</file>
+        <file>ListViewModelButt.qml</file>
+        <file>ListViewModelToggle.qml</file>
+        <file>ListViewModelText.qml</file>
+        <file>Test_create_component_text.qml</file>
+        <file>MainObjectControlConstruct.qml</file>
+        <file>CustomButtons_Presset.qml</file>
+        <file>MainMenuPressets.qml</file>
+        <file>CustomToggles_Presset.qml</file>
+        <file>Test_create_component_tumb_3pos.qml</file>
+        <file>CustomComponents/Tumblers_CheckBox.qml</file>
+        <file>CustomComponents/Arrow_set.qml</file>
+        <file>WorkBenchConstructor.qml</file>
+        <file>ComponentFactory.qml</file>
+        <file>DragArea.qml</file>
+        <file>HoverBorder.qml</file>
+    </qresource>
+</RCC>

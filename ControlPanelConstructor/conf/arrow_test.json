@@ -1,0 +1,45 @@
+{
+    "Su_35": {
+        "Substrates": [
+            {
+                "height": 61,
+                "name": "componentForObjectCreation",
+                "rotation": 0,
+                "subtype": "Voltmeter_001",
+                "type": "Substrates",
+                "width": 61,
+                "x": 165,
+                "y": 148,
+                "z": 0
+            }
+        ],
+        "Toggle": [
+            {
+                "height": 61,
+                "name": "arr_volt_dc",
+                "rotation": -110,
+                "subtype": "Arrow_Voltmeter_001",
+                "type": "Toggle",
+                "width": 61,
+                "x": 165,
+                "y": 152,
+                "z": 1,
+				"property": [110,30]
+            }
+        ],
+		"Tumblers": [
+            {
+                "height": 60,
+				"name" : "tbl_illumination_ki",
+                "property": "my_default",
+                "rotation": 0,
+                "subtype": "2pos_Blue_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 21,
+                "x": 677,
+                "y": 156,
+                "z": 1
+            }
+        ]
+    }
+}

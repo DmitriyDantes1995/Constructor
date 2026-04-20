@@ -1,0 +1,27 @@
+module Avia2020.VirtualCockpit.blocks
+
+Right_up_bort_block_1 1.0 Right_up_bort_block_1.qml
+Right_up_bort_block_2 1.0 Right_up_bort_block_2.qml
+Right_up_bort_block_3 1.0 Right_up_bort_block_3.qml
+Right_up_bort_block_4 1.0 Right_up_bort_block_4.qml
+Right_up_bort_block_5 1.0 Right_up_bort_block_5.qml
+Right_up_bort_block_6 1.0 Right_up_bort_block_6.qml
+Right_up_bort_block_7 1.0 Right_up_bort_block_7.qml
+Right_up_bort_block_8 1.0 Right_up_bort_block_8.qml
+Right_up_bort_block_9 1.0 Right_up_bort_block_9.qml
+Right_up_bort_block_10 1.0 Right_up_bort_block_10.qml
+Right_up_bort_block_11 1.0 Right_up_bort_block_11.qml
+
+CustomGreen_lb 1.0 primitives/CustomGreen_lb.qml
+CustomLamp_Red_lb 1.0 primitives/CustomLamp_Red_lb.qml
+CustomTumbler_Yellow_2pos 1.0 primitives/CustomTumbler_Yellow_2pos.qml
+CustomPanelText 1.0 primitives/CustomPanelText.qml
+CustomRoundSwitch 1.0 primitives/CustomRoundSwitch.qml
+Pin 1.0 primitives/Pin.qml
+YellowPad 1.0 primitives/YellowPad.qml
+Custom_button_red 1.0 primitives/Custom_button_red.qml
+CustomTumbler_3pos 1.0 primitives/CustomTumbler_3pos.qml
+CustomTumbler_lid_red 1.0 primitives/CustomTumbler_lid_red.qml
+CustomTumbler_wall_2pos 1.0 primitives/CustomTumbler_wall_2pos.qml
+CustomTumbler_Blue_2pos 1.0 primitives/CustomTumbler_Blue_2pos.qml
+CustomTumbler_Gray_tight 1.0 primitives/CustomTumbler_Gray_tight.qml

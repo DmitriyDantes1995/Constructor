@@ -1,0 +1,27 @@
+{
+    "Su_35": {
+        "Tumblers": [
+            {
+                "height": 60,
+                "rotation": 0,
+                "subtype": "2pos_Blue_Tumbler_Down_100",
+                "type": "Tumblers",
+                "width": 21,
+                "x": 169,
+                "y": 214,
+                "z": 1
+            },
+            {
+                "height": 60,
+                "property": "my_default",
+                "rotation": 0,
+                "subtype": "2pos_Blue_Tumbler_Up_100",
+                "type": "Tumblers",
+                "width": 21,
+                "x": 219,
+                "y": 230,
+                "z": 1
+            }
+        ]
+    }
+}

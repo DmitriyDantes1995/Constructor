@@ -1,0 +1,13 @@
+{
+    "transport" : {
+		"tcp" : { 
+			"ip" : "127.0.0.1", 
+			"port": 31001 
+		}
+    },
+    "workingDirectory" : "",
+    "splash" : {
+        "file" : "su25.png",
+        "onStart" : false
+    }    
+}

@@ -1,0 +1,34 @@
+{    
+    "include" : [
+        {
+        "key"   : "agents",
+        "file"  : "su25.agents"
+        },   
+        {
+        "key"   : "qubit",
+        "file"  : "su25_qubit.jdata"
+        }
+    ],  
+    "launcher" : {
+        "include" : {
+            "key"   : "agents",
+            "file"  : "su25.agents"
+        },   
+        "applications" : {																			
+            "qServer" : { 
+				"file" : "%QUBIT_PATH%/qServer/qServer.exe",  
+				"arguments" : ["ssb_server.jdata"],                                                                         
+				"viewPath" : "Qubit/qServer"
+			},
+            "qShm" : { 
+				"file" : "%QUBIT_PATH%/qShm/qShm.exe",  
+				"arguments" : ["ssb_shm_conf.jdata"],                                                                         
+				"viewPath" : "Qubit/qServer",
+				"delay_autostart" : 5
+			}			
+        },
+        "script" : {
+            "file" : "launchScript.js"
+        }
+    }
+}
